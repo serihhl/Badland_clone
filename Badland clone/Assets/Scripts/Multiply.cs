@@ -8,8 +8,9 @@ public class Multiply : MonoBehaviour
     {
         for (int i = 0; i < multiplyAmount; i++)
         {
-            Instantiate(characterPrefab, transform.localPosition, transform.localRotation);
-            
+            GameObject clone = Instantiate(characterPrefab, transform.localPosition, transform.localRotation);
+            clone.layer = LayerMask.NameToLayer("player");
+            clone.tag = "Player";
         }
         Destroy(gameObject);
     }
