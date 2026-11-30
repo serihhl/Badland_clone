@@ -9,6 +9,7 @@ public class GameManager : MonoBehaviour
     character character;
     [SerializeField] GameObject characterPrefab;
     [SerializeField] List<character> characters;
+    public List<Checkpoint> checkpoints;
     public List<PickUpItemType> charaterItems;
     Transform checkpointToLoad;
     private void Awake()
@@ -30,6 +31,10 @@ public class GameManager : MonoBehaviour
             character.PickUpActivated(pickup);
         }
 
+    }
+    public void CheckpointFound()
+    {
+        
     }
 
     private void Start() {
