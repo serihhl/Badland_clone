@@ -141,7 +141,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
   speed: 12
   collider: {fileID: 8541393785221403230}
-  character: {fileID: 0}
 --- !u!50 &3060737515791853723
 Rigidbody2D:
   serializedVersion: 5
