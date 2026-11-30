@@ -5,7 +5,6 @@ using System.Collections.Generic;
 
 public class GameManager : MonoBehaviour
 {
-
     character character;
     public List<PickUpItemType> charaterItems;
     
@@ -20,7 +19,6 @@ public class GameManager : MonoBehaviour
     private void Start() {
 
         character = FindAnyObjectByType<character>();
-
     }
 
 }
