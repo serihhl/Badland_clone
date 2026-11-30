@@ -21,7 +21,6 @@ public class character : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         gm = FindAnyObjectByType<GameManager>();
-        GameObject[] characters = GameObject.FindGameObjectsWithTag("Player");
     }
 
     public void flyingForward()
