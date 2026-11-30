@@ -2,6 +2,8 @@ using NUnit.Framework;
 using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -12,6 +14,7 @@ public class GameManager : MonoBehaviour
     public List<Checkpoint> checkpoints;
     public List<PickUpItemType> charaterItems;
     Transform checkpointToLoad;
+    public string scene;
     private void Awake()
     {
         if (instance == null)
@@ -24,7 +27,35 @@ public class GameManager : MonoBehaviour
             Destroy(gameObject);
         }
     }
+    void Update()
+    {
+        if (Keyboard.current.lKey.wasPressedThisFrame)
+        {
 
+        }
+    }
+    void LoadFromCheckpoint()
+    {
+        SceneManager.LoadScene(scene);
+        var cha = Instantiate(characterPrefab);
+        cha.transform.position = checkpointToLoad.position;
+    }
+    public void LoadScene(string newScene)
+    {
+        scene = newScene;
+        var checkpoints = FindObjectsByType<Checkpoint>();
+        checkpointToLoad = null;
+        foreach (var c in checkpoints)
+        {
+            if (c.levelStart)
+            {
+                checkpointToLoad = c.transform;
+            }
+        }
+        if (checkpointToLoad == null)
+            Debug.LogError("No starting checkpoint");
+        LoadFromCheckpoint();
+    }
     public void PickUpActivated(PickUpItemType pickup) {
 
        if (charaterItems.Contains(pickup)) {
@@ -32,9 +63,9 @@ public class GameManager : MonoBehaviour
         }
 
     }
-    public void CheckpointFound()
+    public void CheckpointFound(Transform t)
     {
-        
+        checkpointToLoad = t;
     }
 
     private void Start() {

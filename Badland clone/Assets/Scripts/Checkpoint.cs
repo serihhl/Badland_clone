@@ -3,6 +3,7 @@ using UnityEngine;
 public class Checkpoint : MonoBehaviour
 {
     GameManager gameManager;
+    public bool levelStart;
     private void Start()
     {
         gameManager = FindAnyObjectByType<GameManager>();
@@ -11,7 +12,7 @@ public class Checkpoint : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            gameManager.CheckpointFound();
+            gameManager.CheckpointFound(transform);
         }
     }
 }
