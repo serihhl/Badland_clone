@@ -5,9 +5,25 @@ using System.Collections.Generic;
 
 public class GameManager : MonoBehaviour
 {
+    public static GameManager instance;
     character character;
+    [SerializeField] GameObject characterPrefab;
+    [SerializeField] List<character> characters;
     public List<PickUpItemType> charaterItems;
-    
+    Transform checkpointToLoad;
+    private void Awake()
+    {
+        if (instance == null)
+        {
+            DontDestroyOnLoad(gameObject);
+            instance = this;
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+
     public void PickUpActivated(PickUpItemType pickup) {
 
        if (charaterItems.Contains(pickup)) {
