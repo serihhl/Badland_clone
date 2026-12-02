@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5299547685600521801}
   - component: {fileID: 5795753196174537182}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: wizard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27,8 +27,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.63466, y: 0.63466, z: 0.63466}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.05, y: 1.05, z: 1.05}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 5628026134877144062}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -103,10 +103,10 @@ GameObject:
   - component: {fileID: 5628026134877144062}
   - component: {fileID: 2849154969064632671}
   - component: {fileID: 5314148411221485417}
-  - component: {fileID: 8698286039419595601}
-  m_Layer: 6
-  m_Name: character
-  m_TagString: Player
+  - component: {fileID: 5178712013646355302}
+  m_Layer: 0
+  m_Name: character red
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -121,8 +121,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0.69, z: 0}
-  m_LocalScale: {x: 0.85687375, y: 0.80314946, z: 0}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.79023916, y: 0.61979854, z: 1.0609787}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 5299547685600521801}
   m_Father: {fileID: 0}
@@ -173,7 +173,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!58 &8698286039419595601
+--- !u!58 &5178712013646355302
 CircleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -207,5 +207,5 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.01, y: 0}
-  m_Radius: 1.5
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 3.03

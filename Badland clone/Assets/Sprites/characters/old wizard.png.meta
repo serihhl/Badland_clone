@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 3dbebe2114c51d0449a9952248cfbf3f
+guid: cc56737dbbeab5a40882bb24c5997d78
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1353868204432478935
-    second: mahdollinen hahmo design_0
+      213: -8037753721514518696
+    second: old wizard_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,23 +102,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: mahdollinen hahmo design_0
+      name: old wizard_0
       rect:
         serializedVersion: 2
-        x: 494
-        y: 449
-        width: 452
-        height: 650
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 334
+        y: 415
+        width: 761
+        height: 761
+      alignment: 9
+      pivot: {x: 0.49794653, y: 0.5032406}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7d2d4e575f7e9c210800000000000000
-      internalID: 1353868204432478935
+      spriteID: 8579d0d7399247090800000000000000
+      internalID: -8037753721514518696
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 995332a77adca2545898267d97fcc0b5
+    spriteID: e88412a3a7d70574c97b9941712d5204
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      mahdollinen hahmo design_0: 1353868204432478935
+      old wizard_0: -8037753721514518696
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
