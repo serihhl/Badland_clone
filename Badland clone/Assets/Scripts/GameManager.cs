@@ -4,6 +4,7 @@ using UnityEngine;
 using System.Collections.Generic;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class GameManager : MonoBehaviour
 {
@@ -36,24 +37,34 @@ public class GameManager : MonoBehaviour
     }
     void LoadFromCheckpoint()
     {
+        StartCoroutine(LoadCoroutine());
+    }
+    IEnumerator LoadCoroutine()
+    {
         SceneManager.LoadScene(scene);
+
+        yield return null;
+
+        if (checkpointToLoad == null)
+        {
+            var checkpoints = FindObjectsByType<Checkpoint>();
+            foreach (var c in checkpoints)
+            {
+                if (c.levelStart)
+                {
+                    checkpointToLoad = c.transform;
+                }
+            }
+            if (checkpointToLoad == null)
+                Debug.LogError("No starting checkpoint");
+        }
         var cha = Instantiate(characterPrefab);
         cha.transform.position = checkpointToLoad.position;
     }
     public void LoadScene(string newScene)
     {
         scene = newScene;
-        var checkpoints = FindObjectsByType<Checkpoint>();
         checkpointToLoad = null;
-        foreach (var c in checkpoints)
-        {
-            if (c.levelStart)
-            {
-                checkpointToLoad = c.transform;
-            }
-        }
-        if (checkpointToLoad == null)
-            Debug.LogError("No starting checkpoint");
         LoadFromCheckpoint();
     }
     public void PickUpActivated(PickUpItemType pickup) {
@@ -69,8 +80,12 @@ public class GameManager : MonoBehaviour
     }
 
     private void Start() {
+        if (scene == "")
+        {
+            scene = SceneManager.GetActiveScene().name;
+            LoadFromCheckpoint();
+        }
 
-        character = FindAnyObjectByType<character>();
     }
 
 }
