@@ -23,6 +23,7 @@ public class character : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         gm = FindAnyObjectByType<GameManager>();
+        mlp = FindAnyObjectByType<Multiply>();
     }
 
     public void flyingForward()
