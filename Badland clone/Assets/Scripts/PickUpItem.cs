@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public enum PickUpItemType { None, BiggerChar, SmallerChar, MultiplyChar, DuplicateChar }
+public enum PickUpItemType { None, BiggerChar, SmallerChar, /*DuplicateChar, MultiplyChar*/ }
 
 public class PickUpItems : MonoBehaviour
 {
@@ -10,6 +10,5 @@ public class PickUpItems : MonoBehaviour
 
         FindAnyObjectByType<GameManager>().PickUpActivated(WhichItem);
         Destroy(gameObject);
-
     }
 }

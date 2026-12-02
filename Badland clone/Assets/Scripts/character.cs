@@ -14,9 +14,6 @@ public class character : MonoBehaviour
     float spinTimer = 0f;
     public float autoSteerFactor;
     public float DeathTimer = 0f;
-    float multiplyAmount = 9f;
-    float duplicateAmount = 1f;
-    public GameObject characterPrefab;
     Rigidbody2D rb;
     Vector2 scale;
     Multiply mlp;
@@ -81,20 +78,6 @@ public class character : MonoBehaviour
         else if (pickup == PickUpItemType.SmallerChar) {
             transform.localScale = new Vector2(transform.localScale.x * 0.75f, transform.localScale.y * 0.80f);
             Physics2D.gravity = new Vector2(Physics2D.gravity.x * 0.85f, Physics2D.gravity.y * 0.85f);
-        }
-        else if (pickup == PickUpItemType.MultiplyChar)
-        {
-            for (int i = 0; i < multiplyAmount; i++)
-            {
-                GameObject clone = Instantiate(characterPrefab, transform.localPosition, transform.localRotation);
-            }
-        }
-        else if (pickup == PickUpItemType.MultiplyChar)
-        {
-            for (int i = 0; i < duplicateAmount; i++)
-            {
-                GameObject clone = Instantiate(characterPrefab, transform.localPosition, transform.localRotation);
-            }
         }
     }
    
