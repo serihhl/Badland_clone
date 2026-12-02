@@ -27,8 +27,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.9700001, y: 0.9700001, z: 0.9700001}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.15, y: 1.15, z: 1.15}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 7299237073237726016}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -121,8 +121,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -2.28427, y: -2.95809, z: 0}
-  m_LocalScale: {x: 0.7054131, y: 0.58430445, z: 0.9392948}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.67, y: 0.5549713, z: 0.89214045}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 3857009190260659894}
   m_Father: {fileID: 0}
@@ -208,4 +208,4 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 3.59
+  m_Radius: 3.75

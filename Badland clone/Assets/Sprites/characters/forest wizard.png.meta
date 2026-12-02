@@ -105,12 +105,12 @@ TextureImporter:
       name: forest wizard_0
       rect:
         serializedVersion: 2
-        x: 475
-        y: 448
-        width: 462
+        x: 398
+        y: 439
+        width: 633
         height: 633
       alignment: 9
-      pivot: {x: 0.5097676, y: 0.5570317}
+      pivot: {x: 0.5050149, y: 0.50712895}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

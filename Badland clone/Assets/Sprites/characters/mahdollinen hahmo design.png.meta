@@ -105,9 +105,9 @@ TextureImporter:
       name: mahdollinen hahmo design_0
       rect:
         serializedVersion: 2
-        x: 494
-        y: 449
-        width: 452
+        x: 395
+        y: 458
+        width: 650
         height: 650
       alignment: 0
       pivot: {x: 0.5, y: 0.5}

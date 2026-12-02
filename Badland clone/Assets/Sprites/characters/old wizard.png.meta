@@ -105,12 +105,12 @@ TextureImporter:
       name: old wizard_0
       rect:
         serializedVersion: 2
-        x: 463
-        y: 404
-        width: 501
+        x: 334
+        y: 415
+        width: 761
         height: 761
       alignment: 9
-      pivot: {x: 0.4979465, y: 0.52498335}
+      pivot: {x: 0.49794653, y: 0.5032406}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
