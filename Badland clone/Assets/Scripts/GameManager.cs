@@ -16,6 +16,7 @@ public class GameManager : MonoBehaviour
     public List<PickUpItemType> charaterItems;
     Transform checkpointToLoad;
     public string scene;
+    Multiply mlp;
     private void Awake()
     {
         if (instance == null)
@@ -72,6 +73,10 @@ public class GameManager : MonoBehaviour
        if (charaterItems.Contains(pickup)) {
             character.PickUpActivated(pickup);
         }
+       //else if (character == null)
+        //{
+
+        //}
 
     }
     public void CheckpointFound(Transform t)

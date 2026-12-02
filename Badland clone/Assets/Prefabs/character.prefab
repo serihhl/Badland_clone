@@ -145,6 +145,9 @@ MonoBehaviour:
   angularVelocity: 1
   angularDampingFactor: 1
   autoSteerFactor: 90
+  DeathTimer: 1.5
+  multiplyAmount: 0
+  characterPrefab: {fileID: 4851483249892468967}
 --- !u!50 &5314148411221485417
 Rigidbody2D:
   serializedVersion: 5

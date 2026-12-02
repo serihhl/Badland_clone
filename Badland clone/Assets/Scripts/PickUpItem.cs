@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public enum PickUpItemType { None, BiggerChar, SmallerChar }
+public enum PickUpItemType { None, BiggerChar, SmallerChar, MultiplyChar, DuplicateChar }
 
 public class PickUpItems : MonoBehaviour
 {
