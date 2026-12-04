@@ -80,6 +80,11 @@ public class character : MonoBehaviour
             transform.localScale = new Vector2(transform.localScale.x * 0.75f, transform.localScale.y * 0.80f);
             Physics2D.gravity = new Vector2(Physics2D.gravity.x * 0.85f, Physics2D.gravity.y * 0.85f);
         }
+        else if (pickup == PickUpItemType.FasterChar) {
+
+        }
+        else if (pickup == PickUpItemType.SlowerChar) {
+            
+        }
     }
-   
 }
