@@ -13,6 +13,7 @@ public class Multiply : MonoBehaviour
             GameObject clone = Instantiate(characterPrefab, transform.localPosition, transform.localRotation);
             clone.layer = LayerMask.NameToLayer("player");
             clone.tag = "Player";
+
         }
         Destroy(gameObject);
     }
