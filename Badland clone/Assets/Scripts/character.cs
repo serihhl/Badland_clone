@@ -81,10 +81,10 @@ public class character : MonoBehaviour
             Physics2D.gravity = new Vector2(Physics2D.gravity.x * 0.85f, Physics2D.gravity.y * 0.85f);
         }
         else if (pickup == PickUpItemType.FasterChar) {
-
+            print("Faster");
         }
         else if (pickup == PickUpItemType.SlowerChar) {
-            
+            print("Slower");
         }
     }
 }
