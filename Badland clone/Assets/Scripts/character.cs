@@ -15,6 +15,8 @@ public class Character : MonoBehaviour
     float spinTimer = 0f;
     public float autoSteerFactor;
     public float DeathTimer = 0f;
+    [SerializeField] int characterSize = 0;
+    [SerializeField] int characterSpeed = 0;
     Rigidbody2D rb;
     Multiply mlp;
     GameManager gm;
@@ -25,7 +27,13 @@ public class Character : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         gm = FindAnyObjectByType<GameManager>();
         mlp = FindAnyObjectByType<Multiply>();
+
+        characterSize = 0;
+        characterSpeed = 0;
     }
+
+    //transform.localScale = new Vector2(transform.localScale.x * 1.25f, transform.localScale.y * 1.20f);
+    //Physics2D.gravity = new Vector2(Physics2D.gravity.x * 1.25f, Physics2D.gravity.y * 1.25f);
 
     public void flyingForward()
     {
@@ -76,15 +84,33 @@ public class Character : MonoBehaviour
 
         if (pickup == PickUpItemType.BiggerChar) {
             print("Bigger");
+            ChangeSize(+1);
         }
         else if (pickup == PickUpItemType.SmallerChar) {
             print("Smaller");
+            ChangeSize(-1);
         }
         else if (pickup == PickUpItemType.FasterChar) {
             print("Faster");
+            ChangeSpeed(+1);
         }
         else if (pickup == PickUpItemType.SlowerChar) {
             print("Slower");
+            ChangeSpeed(-1);
         }
+    }
+
+    public void ChangeSize(int delta) {
+
+        characterSize += delta;
+        print(delta);
+
+    }
+
+    public void ChangeSpeed(int delta) {
+
+        characterSpeed += delta;
+        print(delta);
+
     }
 }
