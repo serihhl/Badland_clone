@@ -13,6 +13,7 @@ public class Checkpoint : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             gameManager.CheckpointFound(transform);
+            Debug.Log("player hit checkpoint");
         }
     }
 }

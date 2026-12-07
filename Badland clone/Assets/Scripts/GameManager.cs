@@ -10,11 +10,13 @@ using System.Transactions;
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
-    character character;
+    Character character;
     [SerializeField] GameObject characterPrefab;
-    [SerializeField] List<character> characters;
+    public List<Character> characters;
     public List<Checkpoint> checkpoints;
+    public List<Multiply> multipliers;
     public List<PickUpItemType> charaterItems;
+    Transform multiplyPos;
     Transform checkpointToLoad;
     public string scene;
     Multiply mlp;
@@ -34,7 +36,7 @@ public class GameManager : MonoBehaviour
     {
         if (Keyboard.current.lKey.wasPressedThisFrame)
         {
-
+            LoadFromCheckpoint();
         }
     }
     void LoadFromCheckpoint()
@@ -60,37 +62,51 @@ public class GameManager : MonoBehaviour
             if (checkpointToLoad == null)
                 Debug.LogError("No starting checkpoint");
         }
+       
         var cha = Instantiate(characterPrefab);
-        characters.Add(cha.GetComponent<character>());
+        characters.Add(cha.GetComponent<Character>());
         cha.transform.position = checkpointToLoad.position;
     }
     public void LoadScene(string newScene)
     {
         scene = newScene;
-        checkpointToLoad = null;
+        //checkpointToLoad = null;
         LoadFromCheckpoint();
     }
     public void PickUpActivated(PickUpItemType pickup) {
        if (charaterItems.Contains(pickup)) {
-            foreach(character cha in characters) {
+            foreach(Character cha in characters) {
                 cha.PickUpActivated(pickup);
             }
-          
-
         }
        
     }
-    public void CheckpointFound(Transform t)
+    public void CheckpointFound(Transform newCheck)
     {
-        checkpointToLoad = t;
+        checkpointToLoad = newCheck;
+        Debug.Log("new checkpoint found");
     }
 
+    public void MultiplierFound(Transform trans)
+    {
+        multiplyPos = trans;
+    }
+    public void MultiplyItem()
+    {
+        var clone = Instantiate(characterPrefab); 
+        characters.Add(clone.GetComponent<Character>());
+        clone.layer = LayerMask.NameToLayer("player");
+        clone.tag = "Player";
+        clone.transform.position = multiplyPos.position;
+
+    }
     private void Start() {
         if (scene == "")
         {
             scene = SceneManager.GetActiveScene().name;
             LoadFromCheckpoint();
+            mlp = FindAnyObjectByType<Multiply>();
+            
         }
     }
-
 }

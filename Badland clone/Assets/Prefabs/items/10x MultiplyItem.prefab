@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4520422365025003802}
   - component: {fileID: 7867512871224143265}
   - component: {fileID: 2099696746744872085}
+  - component: {fileID: -8718082749951850799}
   m_Layer: 0
   m_Name: 10x MultiplyItem
   m_TagString: Untagged
@@ -64,7 +65,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -97,6 +98,20 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &-8718082749951850799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2476179100533522094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bb76dfccefd5e244aa9fe6c071aa651, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Multiply
+  characterPrefab: {fileID: 4851483249892468967, guid: c49935dbd12afea439ed5d1cd6e32a51, type: 3}
+  multiplyAmount: 9
 --- !u!1 &6599236861544421093
 GameObject:
   m_ObjectHideFlags: 0
@@ -176,7 +191,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3980332276191307346, guid: ab2434e637e70dd4d8dd92e4d9de2144, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

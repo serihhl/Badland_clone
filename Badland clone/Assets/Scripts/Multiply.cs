@@ -1,19 +1,27 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class Multiply : MonoBehaviour
 {
     public GameObject characterPrefab;
-    public List<GameObject> characters = new List<GameObject>();
     public float multiplyAmount;
-    private void OnCollisionEnter2D(Collision2D collision)
+    GameManager gm;
+    private void Start()
     {
-        for (int i = 0; i < multiplyAmount; i++)
+        gm = FindAnyObjectByType<GameManager>();
+    }
+        private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
         {
-            GameObject clone = Instantiate(characterPrefab, transform.localPosition, transform.localRotation);
-            clone.layer = LayerMask.NameToLayer("player");
-            clone.tag = "Player";
+            gm.MultiplierFound(transform);
+
+            for (int i = 0; i < multiplyAmount; i++)
+            {
+                gm.MultiplyItem();
+            }
+            Destroy(gameObject);
         }
-        Destroy(gameObject);
     }
 }

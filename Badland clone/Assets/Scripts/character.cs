@@ -1,10 +1,11 @@
 using NUnit.Framework;
+using System;
 using System.Reflection.Metadata.Ecma335;
 using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class character : MonoBehaviour
+public class Character : MonoBehaviour
 {
     public float freeSpinTime = 2f;
     public float speed = 5f;
@@ -14,17 +15,24 @@ public class character : MonoBehaviour
     float spinTimer = 0f;
     public float autoSteerFactor;
     public float DeathTimer = 0f;
+    [SerializeField] int characterSize = 0;
+    [SerializeField] int characterSpeed = 0;
     Rigidbody2D rb;
-    Vector2 scale;
     Multiply mlp;
     GameManager gm;
-   
+    Camera camera;
+
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         gm = FindAnyObjectByType<GameManager>();
         mlp = FindAnyObjectByType<Multiply>();
+        camera = FindAnyObjectByType<Camera>();
     }
+
+    //transform.localScale = new Vector2(transform.localScale.x * 1.25f, transform.localScale.y * 1.20f);
+    //Physics2D.gravity = new Vector2(Physics2D.gravity.x * 1.25f, Physics2D.gravity.y * 1.25f);
 
     public void flyingForward()
     {
@@ -52,7 +60,7 @@ public class character : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
         if (collision.gameObject.CompareTag("Damaging")) {
-            Destroy(gameObject);
+            death();
 
         } else if (collision.gameObject.CompareTag("Spikeball")) {
 
@@ -64,22 +72,48 @@ public class character : MonoBehaviour
         }
     }
 
-    void death() {
+    public void death() {
 
         Destroy(gameObject);
-
+        gm.characters.Remove(this);
+        Debug.Log("died");
     }
 
     public void PickUpActivated(PickUpItemType pickup) {
 
         if (pickup == PickUpItemType.BiggerChar) {
-            transform.localScale = new Vector2(transform.localScale.x * 1.25f, transform.localScale.y * 1.20f);
-            Physics2D.gravity = new Vector2(Physics2D.gravity.x * 1.25f, Physics2D.gravity.y * 1.25f);
+            print("Bigger");
+            //ChangeSize(+1);
+            characterSize++;
         }
         else if (pickup == PickUpItemType.SmallerChar) {
-            transform.localScale = new Vector2(transform.localScale.x * 0.75f, transform.localScale.y * 0.80f);
-            Physics2D.gravity = new Vector2(Physics2D.gravity.x * 0.85f, Physics2D.gravity.y * 0.85f);
+            print("Smaller");
+            //ChangeSize(-1);
+            characterSize--;
+        }
+        else if (pickup == PickUpItemType.FasterChar) {
+            print("Faster");
+            //ChangeSpeed(+1);
+            characterSpeed++;
+        }
+        else if (pickup == PickUpItemType.SlowerChar) {
+            print("Slower");
+            //ChangeSpeed(-1);
+            characterSpeed--;
         }
     }
-   
+
+    //public void ChangeSize(int delta) {
+
+    //    characterSize += delta;
+    //    print(delta);
+
+    //}
+
+    //public void ChangeSpeed(int delta) {
+
+    //    characterSpeed += delta;
+    //    print(delta);
+
+    //}
 }

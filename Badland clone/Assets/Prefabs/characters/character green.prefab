@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: 287721372695792790}
   - component: {fileID: 5666803474619181454}
   - component: {fileID: 1692671044308461083}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: character green
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -54,6 +54,8 @@ MonoBehaviour:
   angularDampingFactor: 1
   autoSteerFactor: 90
   DeathTimer: 1.5
+  characterSize: 0
+  characterSpeed: 0
 --- !u!50 &5666803474619181454
 Rigidbody2D:
   serializedVersion: 5
@@ -127,7 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8221463870121940221}
   - component: {fileID: 1077318180224516843}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: forest wizard_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -196,7 +198,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4481319023609438289, guid: fc9a7bf0d870ce241b0788ce4346d837, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
