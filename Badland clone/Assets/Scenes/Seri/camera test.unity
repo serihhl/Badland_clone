@@ -1718,10 +1718,6 @@ PrefabInstance:
       value: Main Camera
       objectReference: {fileID: 0}
     - target: {fileID: 5340168165036875351, guid: 132c83db651df854385dceea0b480fda, type: 3}
-      propertyPath: speed
-      value: 2.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 5340168165036875351, guid: 132c83db651df854385dceea0b480fda, type: 3}
       propertyPath: deathpos
       value: 29
       objectReference: {fileID: 0}
