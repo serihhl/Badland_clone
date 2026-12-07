@@ -76,13 +76,9 @@ public class Character : MonoBehaviour
 
         if (pickup == PickUpItemType.BiggerChar) {
             print("Bigger");
-            //transform.localScale = new Vector2(transform.localScale.x * 1.25f, transform.localScale.y * 1.20f);
-            //Physics2D.gravity = new Vector2(Physics2D.gravity.x * 1.25f, Physics2D.gravity.y * 1.25f);
         }
         else if (pickup == PickUpItemType.SmallerChar) {
             print("Smaller");
-            //transform.localScale = new Vector2(transform.localScale.x * 0.75f, transform.localScale.y * 0.80f);
-            //Physics2D.gravity = new Vector2(Physics2D.gravity.x * 0.85f, Physics2D.gravity.y * 0.85f);
         }
         else if (pickup == PickUpItemType.FasterChar) {
             print("Faster");
