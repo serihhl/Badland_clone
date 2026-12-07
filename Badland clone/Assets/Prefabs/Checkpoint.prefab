@@ -92,7 +92,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b011ced0df0f6d1448ac8ee15efbe0a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
-  levelStart: 1
+  levelStart: 0
 --- !u!1 &7170105575581044988
 GameObject:
   m_ObjectHideFlags: 0
