@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5299547685600521801}
   - component: {fileID: 5795753196174537182}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wizard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -104,9 +104,9 @@ GameObject:
   - component: {fileID: 2849154969064632671}
   - component: {fileID: 5314148411221485417}
   - component: {fileID: 5178712013646355302}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: character red
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
