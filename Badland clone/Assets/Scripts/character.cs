@@ -53,8 +53,7 @@ public class Character : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
         if (collision.gameObject.CompareTag("Damaging")) {
-            Destroy(gameObject);
-            gm.characters.Remove(gameObject.GetComponent<Character>());
+            death();
 
         } else if (collision.gameObject.CompareTag("Spikeball")) {
 
@@ -69,8 +68,8 @@ public class Character : MonoBehaviour
     void death() {
 
         Destroy(gameObject);
-        gm.characters.Remove(gameObject.GetComponent<Character>());
-
+        gm.characters.Remove(this);
+        Debug.Log("died");
     }
 
     public void PickUpActivated(PickUpItemType pickup) {
