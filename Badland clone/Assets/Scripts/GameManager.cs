@@ -10,9 +10,9 @@ using System.Transactions;
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
-    character character;
+    Character character;
     [SerializeField] GameObject characterPrefab;
-    [SerializeField] List<character> characters;
+    public List<Character> characters;
     public List<Checkpoint> checkpoints;
     public List<PickUpItemType> charaterItems;
     Transform checkpointToLoad;
@@ -61,7 +61,7 @@ public class GameManager : MonoBehaviour
                 Debug.LogError("No starting checkpoint");
         }
         var cha = Instantiate(characterPrefab);
-        characters.Add(cha.GetComponent<character>());
+        characters.Add(cha.GetComponent<Character>());
         cha.transform.position = checkpointToLoad.position;
     }
     public void LoadScene(string newScene)
@@ -72,7 +72,7 @@ public class GameManager : MonoBehaviour
     }
     public void PickUpActivated(PickUpItemType pickup) {
        if (charaterItems.Contains(pickup)) {
-            foreach(character cha in characters) {
+            foreach(Character cha in characters) {
                 cha.PickUpActivated(pickup);
             }
           

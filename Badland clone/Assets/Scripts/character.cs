@@ -1,10 +1,11 @@
 using NUnit.Framework;
+using System;
 using System.Reflection.Metadata.Ecma335;
 using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class character : MonoBehaviour
+public class Character : MonoBehaviour
 {
     public float freeSpinTime = 2f;
     public float speed = 5f;
@@ -53,6 +54,7 @@ public class character : MonoBehaviour
         spinTimer = 0;
         if (collision.gameObject.CompareTag("Damaging")) {
             Destroy(gameObject);
+            gm.characters.Remove(gameObject.GetComponent<Character>());
 
         } else if (collision.gameObject.CompareTag("Spikeball")) {
 
@@ -67,6 +69,7 @@ public class character : MonoBehaviour
     void death() {
 
         Destroy(gameObject);
+        gm.characters.Remove(gameObject.GetComponent<Character>());
 
     }
 
