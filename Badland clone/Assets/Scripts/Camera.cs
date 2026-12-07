@@ -8,13 +8,26 @@ public class Camera : MonoBehaviour
     public Vector3 direction = Vector3.right;
     public Transform character;
     public float chapos;
+    public float deathpos;
+    Character cha;
+
+    private void Start() {
+
+        cha = FindAnyObjectByType<Character>();
+
+    }
 
     private void Update() {
 
         var edge = character.position.x + chapos;
+        var deathEdge = character.position.x + deathpos;
         if (transform.position.x < edge) {
 
             transform.position = new Vector3(edge, 0, -25.9f);
+
+        } else if (transform.position.x > deathEdge){
+
+            cha.death();
 
         } else {
 

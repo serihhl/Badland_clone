@@ -20,6 +20,7 @@ public class Character : MonoBehaviour
     Rigidbody2D rb;
     Multiply mlp;
     GameManager gm;
+    Camera camera;
 
 
     void Start()
@@ -27,9 +28,7 @@ public class Character : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         gm = FindAnyObjectByType<GameManager>();
         mlp = FindAnyObjectByType<Multiply>();
-
-        characterSize = 0;
-        characterSpeed = 0;
+        camera = FindAnyObjectByType<Camera>();
     }
 
     //transform.localScale = new Vector2(transform.localScale.x * 1.25f, transform.localScale.y * 1.20f);
@@ -73,7 +72,7 @@ public class Character : MonoBehaviour
         }
     }
 
-    void death() {
+    public void death() {
 
         Destroy(gameObject);
         gm.characters.Remove(this);
@@ -84,33 +83,37 @@ public class Character : MonoBehaviour
 
         if (pickup == PickUpItemType.BiggerChar) {
             print("Bigger");
-            ChangeSize(+1);
+            //ChangeSize(+1);
+            characterSize++;
         }
         else if (pickup == PickUpItemType.SmallerChar) {
             print("Smaller");
-            ChangeSize(-1);
+            //ChangeSize(-1);
+            characterSize--;
         }
         else if (pickup == PickUpItemType.FasterChar) {
             print("Faster");
-            ChangeSpeed(+1);
+            //ChangeSpeed(+1);
+            characterSpeed++;
         }
         else if (pickup == PickUpItemType.SlowerChar) {
             print("Slower");
-            ChangeSpeed(-1);
+            //ChangeSpeed(-1);
+            characterSpeed--;
         }
     }
 
-    public void ChangeSize(int delta) {
+    //public void ChangeSize(int delta) {
 
-        characterSize += delta;
-        print(delta);
+    //    characterSize += delta;
+    //    print(delta);
 
-    }
+    //}
 
-    public void ChangeSpeed(int delta) {
+    //public void ChangeSpeed(int delta) {
 
-        characterSpeed += delta;
-        print(delta);
+    //    characterSpeed += delta;
+    //    print(delta);
 
-    }
+    //}
 }
