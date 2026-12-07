@@ -14,7 +14,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] GameObject characterPrefab;
     public List<Character> characters;
     public List<Checkpoint> checkpoints;
+    public List<Multiply> multipliers;
     public List<PickUpItemType> charaterItems;
+    Transform multiplyPos;
     Transform checkpointToLoad;
     public string scene;
     Multiply mlp;
@@ -85,12 +87,18 @@ public class GameManager : MonoBehaviour
         checkpointToLoad = t;
     }
 
+    public void MultiplierFound(Transform trans)
+    {
+        multiplyPos = trans;
+    }
     public void MultiplyItem()
     {
-        var clone = Instantiate(characterPrefab, transform.localPosition, transform.localRotation);
+        var clone = Instantiate(characterPrefab); 
         characters.Add(clone.GetComponent<Character>());
         clone.layer = LayerMask.NameToLayer("player");
         clone.tag = "Player";
+        clone.transform.position = multiplyPos.position;
+
     }
 
     private void Start() {
@@ -98,6 +106,8 @@ public class GameManager : MonoBehaviour
         {
             scene = SceneManager.GetActiveScene().name;
             LoadFromCheckpoint();
+            mlp = FindAnyObjectByType<Multiply>();
+            
         }
     }
 }
