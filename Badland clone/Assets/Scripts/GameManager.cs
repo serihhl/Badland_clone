@@ -85,6 +85,14 @@ public class GameManager : MonoBehaviour
         checkpointToLoad = t;
     }
 
+    public void MultiplyItem()
+    {
+        var clone = Instantiate(characterPrefab, transform.localPosition, transform.localRotation);
+        characters.Add(clone.GetComponent<Character>());
+        clone.layer = LayerMask.NameToLayer("player");
+        clone.tag = "Player";
+    }
+
     private void Start() {
         if (scene == "")
         {
@@ -92,5 +100,4 @@ public class GameManager : MonoBehaviour
             LoadFromCheckpoint();
         }
     }
-
 }
