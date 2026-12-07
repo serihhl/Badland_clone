@@ -82,6 +82,8 @@ public class character : MonoBehaviour
         }
         else if (pickup == PickUpItemType.FasterChar) {
             print("Faster");
+            var newSpeed = speed * 3;
+            transform.Translate(Vector2.zero * newSpeed * Time.deltaTime);
         }
         else if (pickup == PickUpItemType.SlowerChar) {
             print("Slower");
