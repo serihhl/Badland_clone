@@ -62,10 +62,7 @@ public class GameManager : MonoBehaviour
             if (checkpointToLoad == null)
                 Debug.LogError("No starting checkpoint");
         }
-        else if (checkpointToLoad != null)
-        {
-            Debug.Log("new checkpoint loading");
-        }
+       
         var cha = Instantiate(characterPrefab);
         characters.Add(cha.GetComponent<Character>());
         cha.transform.position = checkpointToLoad.position;
@@ -73,7 +70,7 @@ public class GameManager : MonoBehaviour
     public void LoadScene(string newScene)
     {
         scene = newScene;
-        checkpointToLoad = null;
+        //checkpointToLoad = null;
         LoadFromCheckpoint();
     }
     public void PickUpActivated(PickUpItemType pickup) {
@@ -84,9 +81,9 @@ public class GameManager : MonoBehaviour
         }
        
     }
-    public void CheckpointFound(Transform t)
+    public void CheckpointFound(Transform newCheck)
     {
-        checkpointToLoad = t;
+        checkpointToLoad = newCheck;
         Debug.Log("new checkpoint found");
     }
 
