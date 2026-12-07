@@ -11,12 +11,17 @@ public class Multiply : MonoBehaviour
     {
         gm = FindAnyObjectByType<GameManager>();
     }
-    private void OnCollisionEnter2D(Collision2D collision)
+        private void OnTriggerEnter2D(Collider2D collision)
     {
-        for (int i = 0; i < multiplyAmount; i++)
+        if (collision.CompareTag("Player"))
         {
-            gm.MultiplyItem();
+            gm.MultiplierFound(transform);
+
+            for (int i = 0; i < multiplyAmount; i++)
+            {
+                gm.MultiplyItem();
+            }
+            Destroy(gameObject);
         }
-        Destroy(gameObject);
     }
 }

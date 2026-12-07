@@ -304,11 +304,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4520422365025003802, guid: de21531ea36cc624fb72826893b77fa2, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -50.37816
+      value: -43.7
       objectReference: {fileID: 0}
     - target: {fileID: 4520422365025003802, guid: de21531ea36cc624fb72826893b77fa2, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 12.23058
+      value: -2.6
       objectReference: {fileID: 0}
     - target: {fileID: 4520422365025003802, guid: de21531ea36cc624fb72826893b77fa2, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1032,6 +1032,10 @@ PrefabInstance:
       propertyPath: character
       value: 
       objectReference: {fileID: 2849154969064632671, guid: c49935dbd12afea439ed5d1cd6e32a51, type: 3}
+    - target: {fileID: 2426840068473170144, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
+      propertyPath: multiplyPos
+      value: 
+      objectReference: {fileID: 5628026134877144062, guid: c49935dbd12afea439ed5d1cd6e32a51, type: 3}
     - target: {fileID: 2426840068473170144, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: multiplyAmount
       value: 9
