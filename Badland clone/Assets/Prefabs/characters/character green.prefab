@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: 287721372695792790}
   - component: {fileID: 5666803474619181454}
   - component: {fileID: 1692671044308461083}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: character green
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -127,7 +127,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8221463870121940221}
   - component: {fileID: 1077318180224516843}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: forest wizard_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
