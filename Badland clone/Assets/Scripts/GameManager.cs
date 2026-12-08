@@ -1,4 +1,5 @@
 using NUnit.Framework;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Transactions;
@@ -21,7 +22,9 @@ public class GameManager : MonoBehaviour
     Transform multiplyPos;
     Transform checkpointToLoad;
     public string scene;
+    Camera camera;
     Multiply mlp;
+
     private void Awake()
     {
         if (instance == null)
@@ -105,7 +108,25 @@ public class GameManager : MonoBehaviour
             scene = SceneManager.GetActiveScene().name;
             LoadFromCheckpoint();
             mlp = FindAnyObjectByType<Multiply>();
+            camera = FindAnyObjectByType<Camera>();
             
         }
+    }
+    public Vector3? GetrightmostCha() {
+        Vector3? rightmost = null;
+        foreach (var c in characters) {
+            // if rightmost == null OR we found character even more right
+
+            rightmost = c.transform.position;
+        }
+
+        return null;
+    }
+
+    public void CharacterDied(Character c) {
+
+        characters.Remove(c);
+        //TODO vika hahmo dead?
+
     }
 }

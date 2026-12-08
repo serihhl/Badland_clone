@@ -77,7 +77,7 @@ public class Character : MonoBehaviour
     public void death() {
 
         Destroy(gameObject);
-        gm.characters.Remove(this);
+        gm.CharacterDied(this);
         Debug.Log("died");
     }
 

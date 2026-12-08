@@ -1,6 +1,9 @@
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Rendering;
+using UnityEngine.TextCore.Text;
+using UnityEngine.UIElements;
 
 public class Camera : MonoBehaviour
 {
@@ -19,14 +22,17 @@ public class Camera : MonoBehaviour
     }
 
     private void Update() {
+        Vector3? rightmost = gm.GetrightmostCha();
 
-        var edge = character.position.x + chapos;
-        var deathEdge = character.position.x + deathpos;
-        if (transform.position.x < edge) {
+        // if null?
+        Vector3 pos = rightmost.Value;
+        var edge = pos.x + chapos;
+        var deathEdge = pos.x + deathpos;
+        if (pos.x < edge) {
 
             transform.position = new Vector3(edge, 0, -25.9f);
 
-        } else if (transform.position.x > deathEdge){
+        } else if (pos.x > deathEdge) {
 
             cha.death();
 
