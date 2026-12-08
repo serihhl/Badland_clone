@@ -11,6 +11,7 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
     Character character;
+    Checkpoint checkpoint;
     [SerializeField] GameObject characterPrefab;
     public List<Character> characters;
     public List<Checkpoint> checkpoints;
@@ -62,6 +63,10 @@ public class GameManager : MonoBehaviour
             if (checkpointToLoad == null)
                 Debug.LogError("No starting checkpoint");
         }
+        else if (checkpointToLoad != null)
+        {
+            checkpointToLoad = transform;
+        }
        
         var cha = Instantiate(characterPrefab);
         characters.Add(cha.GetComponent<Character>());
@@ -84,6 +89,7 @@ public class GameManager : MonoBehaviour
     public void CheckpointFound(Transform newCheck)
     {
         checkpointToLoad = newCheck;
+        checkpoints.Add(checkpointToLoad.GetComponent<Checkpoint>());
         Debug.Log("new checkpoint found");
     }
 
