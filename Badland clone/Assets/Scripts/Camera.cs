@@ -10,10 +10,11 @@ public class Camera : MonoBehaviour
     public float chapos;
     public float deathpos;
     Character cha;
-
+    GameManager gm;
     private void Start() {
 
         cha = FindAnyObjectByType<Character>();
+        gm = FindAnyObjectByType<GameManager>();
 
     }
 

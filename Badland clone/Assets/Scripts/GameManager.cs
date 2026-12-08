@@ -33,6 +33,11 @@ public class GameManager : MonoBehaviour
             Destroy(gameObject);
         }
     }
+    public void CheckpointFound(Transform newCheck)
+    {
+        checkpointToLoad = newCheck;
+        Debug.Log("new checkpoint found");
+    }
     void Update()
     {
         if (Keyboard.current.lKey.wasPressedThisFrame)
@@ -63,11 +68,6 @@ public class GameManager : MonoBehaviour
             if (checkpointToLoad == null)
                 Debug.LogError("No starting checkpoint");
         }
-        else if (checkpointToLoad != null)
-        {
-            checkpointToLoad = transform;
-        }
-       
         var cha = Instantiate(characterPrefab);
         characters.Add(cha.GetComponent<Character>());
         cha.transform.position = checkpointToLoad.position;
@@ -84,18 +84,10 @@ public class GameManager : MonoBehaviour
                 cha.PickUpActivated(pickup);
             }
         }
-       
     }
-    public void CheckpointFound(Transform newCheck)
+    public void MultiplierFound(Transform newMulti)
     {
-        checkpointToLoad = newCheck;
-        checkpoints.Add(checkpointToLoad.GetComponent<Checkpoint>());
-        Debug.Log("new checkpoint found");
-    }
-
-    public void MultiplierFound(Transform trans)
-    {
-        multiplyPos = trans;
+        multiplyPos = newMulti;
     }
     public void MultiplyItem()
     {
