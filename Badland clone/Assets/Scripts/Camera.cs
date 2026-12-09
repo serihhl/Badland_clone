@@ -21,28 +21,39 @@ public class Camera : MonoBehaviour
 
     }
 
-    //private void Update() {
-    //    Vector3? rightmost = gm.GetrightmostCha();
+    private void Update()
+    {
+        Vector3? rightmost = gm.GetrightmostCha();
 
-    //    // if null?
-    //    Vector3 pos = rightmost.Value;
-    //    var edge = pos.x + chapos;
-    //    var deathEdge = pos.x + deathpos;
-    //    if (pos.x < edge) {
+        // if null?
+        if (rightmost == null)
+        {
+            print("cxxxxx");
+            return;
+        }
+        Vector3 pos = rightmost.Value;
+        var edge = pos.x + chapos;
+        var deathEdge = pos.x + deathpos;
+        if (pos.x < edge)
+        {
 
-    //        transform.position = new Vector3(edge, 0, -25.9f);
+            transform.position = new Vector3(edge, 0, -25.9f);
 
-    //    } else if (pos.x > deathEdge) {
+        }
+        else if (pos.x > deathEdge)
+        {
 
-    //        cha.death();
+            //cha.death();
 
-    //    } else {
+        }
+        else
+        {
 
-    //        var p = transform.position;
-    //        p.x = speed * Time.deltaTime;
-    //        transform.position += direction * p.x;
+            var p = transform.position;
+            p.x = speed * Time.deltaTime;
+            transform.position += direction * p.x;
 
         }
 
-//    }
-//}
+    }
+}
