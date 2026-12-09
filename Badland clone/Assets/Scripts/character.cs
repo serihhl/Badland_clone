@@ -19,29 +19,29 @@ public class Character : MonoBehaviour
     Multiply mlp;
     GameManager gm;
     Camera camera;
-
     Vector3 originalScale;
+    Vector3 originalGravity;
 
 
     void Start()
     {
         originalScale = transform.localScale;
+        originalGravity = Physics2D.gravity;
         rb = GetComponent<Rigidbody2D>();
         gm = FindAnyObjectByType<GameManager>();
         mlp = FindAnyObjectByType<Multiply>();
         camera = FindAnyObjectByType<Camera>();
 
     }
-
-    //Physics2D.gravity = new Vector2(Physics2D.gravity.x * 1.25f, Physics2D.gravity.y * 1.25f);
-
     public void flyingForward()
     {
         rb.linearVelocity = direction * speed;
     }
 
     public void SizeSpeedValuesChanged() {
+
         transform.localScale = originalScale * (1 + gm.characterSize * 0.2f);
+        Physics2D.gravity = originalGravity * (1 + gm.characterSize * 0.15f);
 
     }
 
