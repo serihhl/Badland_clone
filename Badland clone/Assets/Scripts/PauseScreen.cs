@@ -3,6 +3,11 @@ using UnityEngine.SceneManagement;
 
 public class PauseScreen : MonoBehaviour
 {
+    GameManager gm;
+    private void Start()
+    {
+        gm = FindAnyObjectByType<GameManager>();
+    }
     public void LoadMenuScene()
     {
         print("xxx");
@@ -14,6 +19,6 @@ public class PauseScreen : MonoBehaviour
     }
     public void Continue()
     {
-       
+        gm.LoadFromCheckpoint();
     }
 }

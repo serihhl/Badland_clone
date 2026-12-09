@@ -50,7 +50,7 @@ public class GameManager : MonoBehaviour
             SceneManager.LoadScene(2);
         }
     }
-    void LoadFromCheckpoint()
+    public void LoadFromCheckpoint()
     {
         StartCoroutine(LoadCoroutine());
     }
