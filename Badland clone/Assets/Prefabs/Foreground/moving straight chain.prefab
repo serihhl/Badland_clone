@@ -143,6 +143,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6315424045553238267, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_SortingOrder
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
     m_RemovedGameObjects: []
@@ -294,6 +298,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6315424045553238267, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_SortingOrder
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
     m_RemovedGameObjects: []
@@ -444,6 +452,10 @@ PrefabInstance:
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6315424045553238267, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_SortingOrder
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
@@ -616,6 +628,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6509609458455259956, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 8080082422739206208, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_Name
       value: closed chain part  (2)
@@ -775,6 +791,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6509609458455259956, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 8080082422739206208, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_Name
       value: closed chain part  (3)
@@ -922,6 +942,10 @@ PrefabInstance:
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6315424045553238267, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_SortingOrder
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
@@ -1098,6 +1122,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6509609458455259956, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 8080082422739206208, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_Name
       value: 'closed chain part '
@@ -1246,6 +1274,10 @@ PrefabInstance:
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6509609458455259956, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8080082422739206208, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_Name

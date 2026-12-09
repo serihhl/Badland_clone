@@ -79,7 +79,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3168833104578157607, guid: 3374e9ba197b9284487cff43bcf54565, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -143,16 +143,16 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.06483249, y: -2.4149885}
+  m_ConnectedAnchor: {x: -12.822432, y: 4.001424}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
     m_MotorSpeed: 0
     m_MaximumMotorForce: 10000
-  m_UseLimits: 0
+  m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: 0
-    m_UpperAngle: 359
+    m_LowerAngle: -12
+    m_UpperAngle: 195
 --- !u!50 &722258936649354583
 Rigidbody2D:
   serializedVersion: 5
