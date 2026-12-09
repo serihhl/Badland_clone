@@ -6,7 +6,7 @@ public class WinScreen : MonoBehaviour
     public void LoadMenuScene()
     {
         print("xxx");
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(0);
     }
     public void Quit()
     {
