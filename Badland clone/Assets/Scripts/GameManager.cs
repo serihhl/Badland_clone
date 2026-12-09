@@ -24,6 +24,8 @@ public class GameManager : MonoBehaviour
     public string scene;
     Camera camera;
     Multiply mlp;
+    public int characterSize { get; private set;  }
+    public int characterSpeed { get; private set; }
 
     private void Awake()
     {
@@ -86,13 +88,7 @@ public class GameManager : MonoBehaviour
         //checkpointToLoad = null;
         LoadFromCheckpoint();
     }
-    public void PickUpActivated(PickUpItemType pickup) {
-       if (charaterItems.Contains(pickup)) {
-            foreach(Character cha in characters) {
-                cha.PickUpActivated(pickup);
-            }
-        }
-    }
+
     public void MultiplierFound(Transform newMulti)
     {
         multiplyPos = newMulti;
@@ -132,5 +128,25 @@ public class GameManager : MonoBehaviour
         characters.Remove(c);
         //TODO vika hahmo dead?
 
+    }
+
+    public void PickUpActivated(PickUpItemType pickup) {
+
+        if (pickup == PickUpItemType.BiggerChar) {
+            print("Bigger");
+            characterSize++;
+        } else if (pickup == PickUpItemType.SmallerChar) {
+            print("Smaller");
+            characterSize--;
+        } else if (pickup == PickUpItemType.FasterChar) {
+            print("Faster");
+            characterSpeed++;
+        } else if (pickup == PickUpItemType.SlowerChar) {
+            print("Slower");
+            characterSpeed--;
+        }            
+        foreach(Character cha in characters) {
+                cha.SizeSpeedValuesChanged();
+            }
     }
 }

@@ -215,6 +215,9 @@
         },
         {
             "m_Id": "7ded159d61624d2295642d9672331485"
+        },
+        {
+            "m_Id": "d498ac9bf6074dcb99b3efad55704948"
         }
     ],
     "m_GroupDatas": [
@@ -603,20 +606,6 @@
                     "m_Id": "b16ed2eb48314479aeca6d3238adfb26"
                 },
                 "m_SlotId": 1
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "552599a2550c441989c8b2dcd8eff4f2"
-                },
-                "m_SlotId": 2
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "06f0d44814f341109feaa0823514fb99"
-                },
-                "m_SlotId": 0
             }
         },
         {
@@ -1168,6 +1157,20 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
+                    "m_Id": "d498ac9bf6074dcb99b3efad55704948"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "06f0d44814f341109feaa0823514fb99"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
                     "m_Id": "e236bd5620d84a019ce6a7d091275b3a"
                 },
                 "m_SlotId": 2
@@ -1177,20 +1180,6 @@
                     "m_Id": "4db7708290054d2f8aab7859342aa7f5"
                 },
                 "m_SlotId": 1
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "efd032a32d7a4436a6025890fa77a50f"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "4db7708290054d2f8aab7859342aa7f5"
-                },
-                "m_SlotId": 0
             }
         },
         {
@@ -3174,6 +3163,24 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+    "m_ObjectId": "3271bbc467474e158dea18078905d70e",
+    "m_Id": 1,
+    "m_DisplayName": "X",
+    "m_SlotType": 0,
+    "m_Hidden": false,
+    "m_HideConnector": false,
+    "m_ShaderOutputName": "X",
+    "m_StageCapability": 3,
+    "m_CustomBinding": "",
+    "m_Value": 1.0,
+    "m_DefaultValue": 0.0,
+    "m_Labels": [],
+    "m_LiteralMode": false
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.Vector3MaterialSlot",
     "m_ObjectId": "32cdd68ef9a74b4fa1dbbcb615695e09",
     "m_Id": 3,
@@ -3649,7 +3656,7 @@
     "m_Type": "UnityEditor.ShaderGraph.Texture2DMaterialSlot",
     "m_ObjectId": "45b0aa1f6ca24abd8b33bc7aa4aec092",
     "m_Id": 0,
-    "m_DisplayName": "CharacterSprite",
+    "m_DisplayName": "_BaseMap",
     "m_SlotType": 1,
     "m_Hidden": false,
     "m_HideConnector": false,
@@ -3817,7 +3824,7 @@
     "m_Title": "0-1 value based on world position",
     "m_Position": {
         "x": -3420.0,
-        "y": 301.4999694824219
+        "y": 301.33331298828125
     }
 }
 
@@ -4104,10 +4111,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 917.0001220703125,
-            "y": 805.5001220703125,
-            "width": 208.0,
-            "height": 302.0
+            "x": 960.6666870117188,
+            "y": 789.3333740234375,
+            "width": 209.33331298828125,
+            "height": 303.9998779296875
         }
     },
     "m_Slots": [
@@ -6622,8 +6629,8 @@
     "m_ObjectId": "8bd0fa15d70648a499f2feb8bcef6923",
     "m_Title": "Wobble character UVs",
     "m_Position": {
-        "x": -1444.4998779296875,
-        "y": -1097.999755859375
+        "x": -1444.6666259765625,
+        "y": -1098.0
     }
 }
 
@@ -9215,6 +9222,50 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector1Node",
+    "m_ObjectId": "d498ac9bf6074dcb99b3efad55704948",
+    "m_Group": {
+        "m_Id": ""
+    },
+    "m_Name": "Float",
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": {
+            "serializedVersion": "2",
+            "x": 940.0001220703125,
+            "y": 629.3334350585938,
+            "width": 127.333251953125,
+            "height": 78.6666259765625
+        }
+    },
+    "m_Slots": [
+        {
+            "m_Id": "3271bbc467474e158dea18078905d70e"
+        },
+        {
+            "m_Id": "ef5b32ff69574558941e2dac52521333"
+        }
+    ],
+    "synonyms": [
+        "Vector 1",
+        "1",
+        "v1",
+        "vec1",
+        "scalar"
+    ],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": {
+        "m_SerializableColors": []
+    },
+    "m_Value": 0.0,
+    "m_ConstIntMode": false
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicVectorMaterialSlot",
     "m_ObjectId": "d5c59aea06ba49848254fa147595570c",
     "m_Id": 2,
@@ -10074,6 +10125,24 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+    "m_ObjectId": "ef5b32ff69574558941e2dac52521333",
+    "m_Id": 0,
+    "m_DisplayName": "Out",
+    "m_SlotType": 1,
+    "m_Hidden": false,
+    "m_HideConnector": false,
+    "m_ShaderOutputName": "Out",
+    "m_StageCapability": 3,
+    "m_CustomBinding": "",
+    "m_Value": 0.0,
+    "m_DefaultValue": 0.0,
+    "m_Labels": [],
+    "m_LiteralMode": true
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.SampleTexture2DNode",
     "m_ObjectId": "efd032a32d7a4436a6025890fa77a50f",
     "m_Group": {
@@ -10350,10 +10419,10 @@
     "promotedFromAssetID": "",
     "promotedFromCategoryName": "",
     "promotedOrdering": -1,
-    "m_Name": "CharacterSprite",
+    "m_Name": "_BaseMap",
     "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "CharacterSprite",
-    "m_DefaultReferenceName": "_CharacterSprite",
+    "m_RefNameGeneratedByDisplayName": "_BaseMap",
+    "m_DefaultReferenceName": "_BaseMap",
     "m_OverrideReferenceName": "",
     "m_GeneratePropertyBlock": true,
     "m_UseCustomSlotLabel": false,
