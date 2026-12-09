@@ -9,6 +9,8 @@ public class PickUpItems : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision) {
 
         FindAnyObjectByType<GameManager>().PickUpActivated(WhichItem);
-        Destroy(gameObject);
+        if (collision.CompareTag("Player")) {
+            Destroy(gameObject);
+        }
     }
 }
