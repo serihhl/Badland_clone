@@ -43,9 +43,7 @@ public class Camera : MonoBehaviour
         }
         else if (pos.x > deathEdge)
         {
-
             cha.death();
-
         }
         else
         {
