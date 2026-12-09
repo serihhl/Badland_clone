@@ -15,32 +15,36 @@ public class Character : MonoBehaviour
     float spinTimer = 0f;
     public float autoSteerFactor;
     public float DeathTimer = 0f;
-    [SerializeField] int characterSize = 0;
-    [SerializeField] int characterSpeed = 0;
     Rigidbody2D rb;
     Multiply mlp;
     GameManager gm;
     Camera camera;
 
+    Vector3 originalScale;
+
 
     void Start()
     {
+        originalScale = transform.localScale;
         rb = GetComponent<Rigidbody2D>();
         gm = FindAnyObjectByType<GameManager>();
         mlp = FindAnyObjectByType<Multiply>();
         camera = FindAnyObjectByType<Camera>();
-        characterSize = 2;
-        characterSpeed = 2;
+
     }
 
-    //transform.localScale = new Vector2(transform.localScale.x * 1.25f, transform.localScale.y * 1.20f);
     //Physics2D.gravity = new Vector2(Physics2D.gravity.x * 1.25f, Physics2D.gravity.y * 1.25f);
 
     public void flyingForward()
     {
         rb.linearVelocity = direction * speed;
     }
-    
+
+    public void SizeSpeedValuesChanged() {
+        transform.localScale = originalScale * (1 + gm.characterSize * 0.2f);
+
+    }
+
     void FixedUpdate()
     {
         if (Keyboard.current.spaceKey.isPressed)
@@ -79,25 +83,5 @@ public class Character : MonoBehaviour
         Destroy(gameObject);
         gm.CharacterDied(this);
         Debug.Log("died");
-    }
-
-    public void PickUpActivated(PickUpItemType pickup) {
-
-        if (pickup == PickUpItemType.BiggerChar) {
-            print("Bigger");
-            characterSize++;
-        }
-        else if (pickup == PickUpItemType.SmallerChar) {
-            print("Smaller");
-            characterSize--;
-        }
-        else if (pickup == PickUpItemType.FasterChar) {
-            print("Faster");
-            characterSpeed++;
-        }
-        else if (pickup == PickUpItemType.SlowerChar) {
-            print("Slower");
-            characterSpeed--;
-        }
     }
 }
