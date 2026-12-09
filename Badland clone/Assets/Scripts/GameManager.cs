@@ -1,12 +1,7 @@
-using NUnit.Framework;
-using System;
 using System.Collections;
 using System.Collections.Generic;
-using System.Transactions;
-using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.XR;
 using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
@@ -20,7 +15,7 @@ public class GameManager : MonoBehaviour
     public List<Multiply> multipliers;
     public List<PickUpItemType> charaterItems;
     Transform multiplyPos;
-    Transform checkpointToLoad;
+    Vector2? checkpointToLoad;
     public string scene;
     Camera camera;
     Multiply mlp;
@@ -37,7 +32,7 @@ public class GameManager : MonoBehaviour
             Destroy(gameObject);
         }
     }
-    public void CheckpointFound(Transform newCheck)
+    public void CheckpointFound(Vector2 newCheck)
     {
         checkpointToLoad = newCheck;
         Debug.Log("new checkpoint found");
@@ -60,7 +55,7 @@ public class GameManager : MonoBehaviour
     IEnumerator LoadCoroutine()
     {
         SceneManager.LoadScene(scene);
-
+        characters.Clear();
         yield return null;
 
         if (checkpointToLoad == null)
@@ -70,7 +65,7 @@ public class GameManager : MonoBehaviour
             {
                 if (c.levelStart)
                 {
-                    checkpointToLoad = c.transform;
+                    checkpointToLoad = c.transform.position;
                 }
             }
             if (checkpointToLoad == null)
@@ -78,7 +73,7 @@ public class GameManager : MonoBehaviour
         }
         var cha = Instantiate(characterPrefab);
         characters.Add(cha.GetComponent<Character>());
-        cha.transform.position = checkpointToLoad.position;
+        cha.transform.position = checkpointToLoad.Value;
     }
     public void LoadScene(string newScene)
     {
@@ -86,9 +81,12 @@ public class GameManager : MonoBehaviour
         //checkpointToLoad = null;
         LoadFromCheckpoint();
     }
-    public void PickUpActivated(PickUpItemType pickup) {
-       if (charaterItems.Contains(pickup)) {
-            foreach(Character cha in characters) {
+    public void PickUpActivated(PickUpItemType pickup)
+    {
+        if (charaterItems.Contains(pickup))
+        {
+            foreach (Character cha in characters)
+            {
                 cha.PickUpActivated(pickup);
             }
         }
@@ -99,35 +97,43 @@ public class GameManager : MonoBehaviour
     }
     public void MultiplyItem()
     {
-        var clone = Instantiate(characterPrefab); 
+        var clone = Instantiate(characterPrefab);
         characters.Add(clone.GetComponent<Character>());
         clone.layer = LayerMask.NameToLayer("player");
         clone.tag = "Player";
         clone.transform.position = multiplyPos.position;
 
     }
-    private void Start() {
+    private void Start()
+    {
         if (scene == "")
         {
             scene = SceneManager.GetActiveScene().name;
             LoadFromCheckpoint();
             mlp = FindAnyObjectByType<Multiply>();
             camera = FindAnyObjectByType<Camera>();
-            
+
         }
     }
-    public Vector3? GetrightmostCha() {
+    public Vector3? GetrightmostCha()
+    {
         Vector3? rightmost = null;
-        foreach (var c in characters) {
+        if (characters.Count == 0)
+            print("zero");
+        foreach (var c in characters)
+        {
             // if rightmost == null OR we found character even more right
-           
-            rightmost = c.transform.position;
-        }
+            if (!rightmost.HasValue || c.transform.position.x > rightmost.Value.x)
+            {
+                rightmost = c.transform.position;
+            }
 
-        return null;
+        }
+        return rightmost;
     }
 
-    public void CharacterDied(Character c) {
+    public void CharacterDied(Character c)
+    {
 
         characters.Remove(c);
         //TODO vika hahmo dead?
