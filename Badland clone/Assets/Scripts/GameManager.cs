@@ -48,6 +48,10 @@ public class GameManager : MonoBehaviour
         {
             LoadFromCheckpoint();
         }
+        if (Keyboard.current.pKey.wasPressedThisFrame)
+        {
+            SceneManager.LoadScene(2);
+        }
     }
     void LoadFromCheckpoint()
     {
@@ -116,7 +120,7 @@ public class GameManager : MonoBehaviour
         Vector3? rightmost = null;
         foreach (var c in characters) {
             // if rightmost == null OR we found character even more right
-
+           
             rightmost = c.transform.position;
         }
 
