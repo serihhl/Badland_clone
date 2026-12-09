@@ -132,6 +132,12 @@ public class GameManager : MonoBehaviour
         //TODO vika hahmo dead?
 
     }
+    public void Death()
+    {
+        Destroy(gameObject);
+        
+        Debug.Log("died");
+    }
 
     public void PickUpActivated(PickUpItemType pickup) {
 

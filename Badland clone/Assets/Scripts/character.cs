@@ -66,22 +66,17 @@ public class Character : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
         if (collision.gameObject.CompareTag("Damaging")) {
-            death();
+            gm.Death();
 
         } else if (collision.gameObject.CompareTag("Spikeball")) {
 
             rb.bodyType = RigidbodyType2D.Kinematic;
             gameObject.transform.SetParent(collision.gameObject.transform);
 
-            Invoke("death", DeathTimer);
+            Invoke("Death", DeathTimer);
             
         }
     }
 
-    public void death() {
-
-        Destroy(gameObject);
-        gm.CharacterDied(this);
-        Debug.Log("died");
-    }
+   
 }
