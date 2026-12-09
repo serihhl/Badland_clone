@@ -7,6 +7,7 @@ public class Portal : MonoBehaviour
     Character character;
     Rigidbody2D playerRB;
     LevelPassed lps;
+    GameManager gm;
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (!other.CompareTag("Player")) return;
@@ -20,7 +21,7 @@ public class Portal : MonoBehaviour
     private void FixedUpdate()
     {
         if (playerRB == null) return;
-        Vector2 direction = ((Vector2)transform.right - playerRB.position).normalized;
+        Vector2 direction = ((Vector2)transform.position - playerRB.position).normalized;
         playerRB.AddForce(direction * pullForce, ForceMode2D.Force);
 
     }
