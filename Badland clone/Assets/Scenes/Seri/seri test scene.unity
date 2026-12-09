@@ -421,6 +421,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 869778339645318219, guid: d63662f4f7e696346a710bd22ded77f4, type: 3}
+      propertyPath: m_SortingOrder
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 2007820069410162569, guid: d63662f4f7e696346a710bd22ded77f4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.885897
@@ -539,6 +543,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5719146603359840789, guid: e94a5560b1ec9fe4a814c4ee12d1378f, type: 3}
+      propertyPath: m_SortingOrder
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 7095788243544797366, guid: e94a5560b1ec9fe4a814c4ee12d1378f, type: 3}
       propertyPath: m_Name
       value: floor
