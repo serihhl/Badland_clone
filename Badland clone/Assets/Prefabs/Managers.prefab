@@ -44,7 +44,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9cf0c4c30269bbf42ac75c4fad107352, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  characterPrefab: {fileID: 0}
+  characterPrefab: {fileID: 4851483249892468967, guid: c49935dbd12afea439ed5d1cd6e32a51, type: 3}
   characters:
   - {fileID: 2849154969064632671, guid: c49935dbd12afea439ed5d1cd6e32a51, type: 3}
   checkpoints:
@@ -52,8 +52,3 @@ MonoBehaviour:
   multipliers: []
   charaterItems: 010000000200000003000000040000000300000004000000i
   scene: vili test scene
-  chapos: -18
-  deathpos: 29
-  characterpos: {fileID: 0}
-  speed: 2.5
-  direction: {x: 1, y: 0, z: 0}
