@@ -38,12 +38,13 @@ public class Camera : MonoBehaviour
         {
 
             transform.position = new Vector3(edge, 0, -25.9f);
+            //-25.9f on kameran etäisyys hahmosta. pitää muttaa järkevämmäks
 
         }
         else if (pos.x > deathEdge)
         {
 
-            //cha.death();
+            cha.death();
 
         }
         else
@@ -54,6 +55,12 @@ public class Camera : MonoBehaviour
             transform.position += direction * p.x;
 
         }
+    }
+
+    private void OnDrawGizmos() {
+
+        //piirrä mis death ja cha pos menee
 
     }
+
 }

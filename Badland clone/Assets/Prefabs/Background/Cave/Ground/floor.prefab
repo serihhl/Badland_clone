@@ -119,7 +119,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 32.54726, y: -14.9, z: 0}
-  m_LocalScale: {x: 0.9483315, y: 0.9483315, z: 0.9483315}
+  m_LocalScale: {x: 0.6633389, y: 0.6633389, z: 0.6633389}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 8404574301660236708}
