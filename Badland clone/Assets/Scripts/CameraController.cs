@@ -49,6 +49,7 @@ public class CameraController : MonoBehaviour
 
         if (newPos.x > transform.position.x)
             transform.position = newPos;
+        
         //Vector3 pos = rightmost.Value;
         //var edge = pos.x + chapos;
         //var deathEdge = pos.x + deathpos;

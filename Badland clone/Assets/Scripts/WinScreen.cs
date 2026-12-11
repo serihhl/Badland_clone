@@ -8,6 +8,11 @@ public class WinScreen : MonoBehaviour
         print("xxx");
         SceneManager.LoadScene(0);
     }
+
+    public void LoadNextScene()
+    {
+        SceneManager.LoadScene(2);  
+    }
     public void Quit()
     {
         Application.Quit();
