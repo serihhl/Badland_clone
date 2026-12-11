@@ -743,7 +743,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2426840068473170144, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: scene
-      value: vili test scene
+      value: First Level
       objectReference: {fileID: 0}
     - target: {fileID: 2426840068473170144, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: checkpoints.Array.size

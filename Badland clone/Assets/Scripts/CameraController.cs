@@ -10,56 +10,75 @@ public class CameraController : MonoBehaviour
     public float speed = 1f;
     public Vector3 direction = Vector3.right;
     public Transform character;
+    public float plusDx = 2f;
+    public Vector3 cameraMovePos;
     public float chapos;
     public float deathpos;
-    Character cha;
+     public bool stopping = false;
+   Character cha;
     GameManager gm;
     private void Start() {
 
         cha = FindAnyObjectByType<Character>();
         gm = GameManager.instance; //FindAnyObjectByType<GameManager>();
-
+        cameraMovePos = transform.position;
     }
 
     private void Update()
     {
-        Vector3? rightmost = gm.GetrightmostCha();
+        if (stopping)
+        {
+            speed -= Time.deltaTime * 0.4f;
+            speed = Mathf.Max(speed, 0);
+        }
+        cameraMovePos.x += Time.deltaTime * speed;
+        var newPos = cameraMovePos;
 
-        // if null?
+        Vector3? rightmost = gm.GetrightmostCha();
         if (rightmost == null)
         {
-            print("cxxxxx");
-            return;
-        }
-        Vector3 pos = rightmost.Value;
-        var edge = pos.x + chapos;
-        var deathEdge = pos.x + deathpos;
-        if (pos.x < edge)
-        {
-
-            transform.position = new Vector3(edge, 0, transform.position.z);
-            //-25.9f on kameran etäisyys hahmosta. pitää muttaa järkevämmäks
-
-        }
-        else if (pos.x > deathEdge)
-        {
-            print("camera killed character");
-            cha.Death();
         }
         else
         {
-
-            var p = transform.position;
-            p.x = speed * Time.deltaTime;
-            transform.position += direction * p.x;
-
+            var r = rightmost.Value;
+            if (r.x - newPos.x > plusDx)
+            {
+                newPos.x = r.x - plusDx;
+            }
         }
+
+        if (newPos.x > transform.position.x)
+            transform.position = newPos;
+        //Vector3 pos = rightmost.Value;
+        //var edge = pos.x + chapos;
+        //var deathEdge = pos.x + deathpos;
+        //if (pos.x < edge)
+        //{
+        //    transform.position = new Vector3(edge, 0, transform.position.z);
+        //}
+        //else if (pos.x < deathEdge)
+        //{
+        //    print("camera killed character");
+        //    cha.Death();
+        //}
+        //else
+        //{
+        //    var p = transform.position;
+        //    p.x = speed * Time.deltaTime;
+        //    transform.position += direction * p.x;
+        //}
+    }
+    public void Stop()
+    {
+        stopping = true;
     }
 
     private void OnDrawGizmos() {
 
         //piirrä mis death ja cha pos menee
-
+        var chaposVector = new Vector3(chapos, 0, 0);
+        var deathposVector = new Vector3(deathpos, 0, 0);
+        Gizmos.DrawLine(chaposVector, deathposVector);
     }
 
 }

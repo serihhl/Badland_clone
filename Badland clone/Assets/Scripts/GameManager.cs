@@ -82,6 +82,9 @@ public partial class GameManager : MonoBehaviour
             if (checkpointToLoad == null)
                 Debug.LogError("No starting checkpoint");
         }
+        mlp = FindAnyObjectByType<Multiply>();
+        camera = FindAnyObjectByType<CameraController>();
+
         var cha = Instantiate(characterPrefab);
         characters.Add(cha.GetComponent<Character>());
         cha.transform.position = checkpointToLoad.Value;
@@ -113,8 +116,6 @@ public partial class GameManager : MonoBehaviour
         {
             scene = SceneManager.GetActiveScene().name;
             LoadFromCheckpoint();
-            mlp = FindAnyObjectByType<Multiply>();
-            camera = FindAnyObjectByType<CameraController>();
 
         }
     }
@@ -142,12 +143,13 @@ public partial class GameManager : MonoBehaviour
         if (characters.Count == 0)
         {
             print("last character died");
-            LoadFromCheckpoint();
+            camera.Stop();
+            Invoke("LoadFromCheckpoint", 3f);
         }
         //TODO vika hahmo dead?
 
     }
-   
+
 
     public void PickUpActivated(PickUpItemType pickup) {
 
