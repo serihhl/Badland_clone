@@ -43,7 +43,8 @@ public class Camera : MonoBehaviour
         }
         else if (pos.x > deathEdge)
         {
-            gm.Death();
+            print("camera killed character");
+            cha.Death();
         }
         else
         {

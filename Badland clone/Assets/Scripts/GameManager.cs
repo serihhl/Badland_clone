@@ -139,15 +139,15 @@ public partial class GameManager : MonoBehaviour
     {
 
         characters.Remove(c);
+        if (characters.Count == 0)
+        {
+            print("last character died");
+            LoadFromCheckpoint();
+        }
         //TODO vika hahmo dead?
 
     }
-    public void Death()
-    {
-        //Destroy(gameObject);
-        
-        Debug.Log("died");
-    }
+   
 
     public void PickUpActivated(PickUpItemType pickup) {
 

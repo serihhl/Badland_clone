@@ -68,7 +68,7 @@ public class Character : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
         if (collision.gameObject.CompareTag("Damaging")) {
-            gm.Death();
+            Death();
 
         } else if (collision.gameObject.CompareTag("Spikeball")) {
 
@@ -79,6 +79,11 @@ public class Character : MonoBehaviour
             
         }
     }
+    public void Death()
+    {
+        Destroy(gameObject);
+        Debug.Log("died");
+        gm.CharacterDied(this);
+    }
 
-   
 }
