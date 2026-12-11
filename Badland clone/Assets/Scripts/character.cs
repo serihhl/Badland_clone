@@ -43,7 +43,7 @@ public class Character : MonoBehaviour
 
         transform.localScale = originalScale * (1 + gm.characterSize * 0.2f);
         Physics2D.gravity = originalGravity * (1 + gm.characterSize * 0.15f);
-        //TODO: MOVEMENTSPEED = originalSpeed * (1 + gm.characterSpeed * 2);
+        speed = speed * (1 + gm.characterSpeed * 0.1f);
 
     }
 
