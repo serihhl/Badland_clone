@@ -63,7 +63,7 @@ public class Character : MonoBehaviour
         var rot = Quaternion.RotateTowards(transform.rotation, Quaternion.identity, t * autoSteerFactor * Time.deltaTime);
         if (rb.bodyType != RigidbodyType2D.Kinematic)
             rb.SetRotation(rot);
-        
+
     }
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
