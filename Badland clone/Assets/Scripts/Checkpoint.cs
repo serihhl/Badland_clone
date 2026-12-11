@@ -6,7 +6,7 @@ public class Checkpoint : MonoBehaviour
     public bool levelStart;
     private void Start()
     {
-        gameManager = FindAnyObjectByType<GameManager>();
+        gameManager = GameManager.instance;
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {

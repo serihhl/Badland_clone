@@ -6,7 +6,7 @@ public class PauseScreen : MonoBehaviour
     GameManager gm;
     private void Start()
     {
-        gm = FindAnyObjectByType<GameManager>();
+        gm = GameManager.instance;
     }
     public void LoadMenuScene()
     {

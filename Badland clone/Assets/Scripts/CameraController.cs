@@ -17,7 +17,7 @@ public class CameraController : MonoBehaviour
     private void Start() {
 
         cha = FindAnyObjectByType<Character>();
-        gm = FindAnyObjectByType<GameManager>();
+        gm = GameManager.instance; //FindAnyObjectByType<GameManager>();
 
     }
 
@@ -43,7 +43,8 @@ public class CameraController : MonoBehaviour
         }
         else if (pos.x > deathEdge)
         {
-            gm.Death();
+            print("camera killed character");
+            cha.Death();
         }
         else
         {
