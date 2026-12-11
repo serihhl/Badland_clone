@@ -20,6 +20,7 @@ public class Character : MonoBehaviour
     GameManager gm;
     CameraController camera;
     Teleport tp;
+    Bomb bomb;
     Vector3 originalScale;
     Vector3 originalGravity;
     Vector3 originalSpeed;
@@ -34,10 +35,12 @@ public class Character : MonoBehaviour
         mlp = FindAnyObjectByType<Multiply>();
         camera = FindAnyObjectByType<CameraController>();
         tp = FindAnyObjectByType<Teleport>();
+        bomb = FindAnyObjectByType<Bomb>();
 
     }
     public void flyingForward()
     {
+        //rb.AddForce(direction.normalized * speed);          <- to fix bomb direction?
         rb.linearVelocity = direction * speed;
     }
 
