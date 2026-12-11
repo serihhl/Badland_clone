@@ -43,7 +43,7 @@ public class Character : MonoBehaviour
 
     public void SizeSpeedValuesChanged() {
 
-        transform.localScale = originalScale * (1 + gm.characterSize * 0.2f);
+        transform.localScale = originalScale * (1 + gm.characterSize * 0.1f);
         Physics2D.gravity = originalGravity * (1 + gm.characterSize * 0.15f);
         speed = speed * (1 + gm.characterSpeed * 0.1f);
 
@@ -93,8 +93,7 @@ public class Character : MonoBehaviour
         print("teleported out");
         var endRb = tp.GetComponent<Rigidbody2D>();
         var endPos = endRb.position;
-        transform.position = new Vector3();
-
+        transform.position = new Vector3(endPos.x + 2, endPos.y, 0);
     }
 
 }

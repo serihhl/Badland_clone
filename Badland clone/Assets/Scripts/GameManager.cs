@@ -171,7 +171,7 @@ public partial class GameManager : MonoBehaviour
             }
     }
 
-    public void Teleportation() {
+    public void TeleportationIn() {
 
         print("teleported in");
 
