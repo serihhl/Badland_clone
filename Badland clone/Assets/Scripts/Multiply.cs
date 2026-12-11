@@ -9,7 +9,11 @@ public class Multiply : MonoBehaviour
     GameManager gm;
     private void Start()
     {
-        gm = FindAnyObjectByType<GameManager>();
+        gm = GameManager.instance;
+        //var gms = FindObjectsByType<GameManager>();
+        //if (gms.Length != 1)
+        //    Debug.LogError("WTF " + gms.Length);
+        //gm = gms[0];
     }
         private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -22,6 +26,7 @@ public class Multiply : MonoBehaviour
                 gm.MultiplyItem();
             }
             Destroy(gameObject);
+            // is this already used?
         }
     }
 }

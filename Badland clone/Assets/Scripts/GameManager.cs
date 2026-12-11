@@ -1,17 +1,18 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
-public class GameManager : MonoBehaviour
+public partial class GameManager : MonoBehaviour
 {
+    [AutoStaticsCleanup]
     public static GameManager instance;
     Character character;
     Checkpoint checkpoint;
     [SerializeField] GameObject characterPrefab;
-    public List<Character> characters;
-    public List<Checkpoint> checkpoints;
+    [SerializeField] List<Character> characters;
     public List<Multiply> multipliers;
     public List<PickUpItemType> charaterItems;
     Transform multiplyPos;
@@ -22,6 +23,7 @@ public class GameManager : MonoBehaviour
     public int characterSize { get; private set;  }
     public int characterSpeed { get; private set; }
 
+    public int howMany;
     private void Awake()
     {
         if (instance == null)
@@ -49,6 +51,13 @@ public class GameManager : MonoBehaviour
         {
             SceneManager.LoadScene(2);
         }
+        if (Keyboard.current.aKey.wasPressedThisFrame)
+        {
+            multiplyPos = characters[0].transform;
+            MultiplyItem();
+        }
+        var gms = FindObjectsByType<GameManager>();
+        howMany = gms.Length;
     }
     public void LoadFromCheckpoint()
     {
@@ -90,10 +99,11 @@ public class GameManager : MonoBehaviour
     }
     public void MultiplyItem()
     {
+        
         var clone = Instantiate(characterPrefab);
         characters.Add(clone.GetComponent<Character>());
-        clone.layer = LayerMask.NameToLayer("player");
-        clone.tag = "Player";
+        //clone.layer = LayerMask.NameToLayer("player");
+        //clone.tag = "Player";
         clone.transform.position = multiplyPos.position;
 
     }

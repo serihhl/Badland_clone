@@ -29,7 +29,7 @@ public class Character : MonoBehaviour
         originalScale = transform.localScale;
         originalGravity = Physics2D.gravity;
         rb = GetComponent<Rigidbody2D>();
-        gm = FindAnyObjectByType<GameManager>();
+        gm = GameManager.instance;
         mlp = FindAnyObjectByType<Multiply>();
         camera = FindAnyObjectByType<Camera>();
 

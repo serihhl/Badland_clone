@@ -17,7 +17,7 @@ public class Camera : MonoBehaviour
     private void Start() {
 
         cha = FindAnyObjectByType<Character>();
-        gm = FindAnyObjectByType<GameManager>();
+        gm = GameManager.instance; //FindAnyObjectByType<GameManager>();
 
     }
 
