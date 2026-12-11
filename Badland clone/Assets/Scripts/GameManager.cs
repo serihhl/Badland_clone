@@ -17,7 +17,7 @@ public class GameManager : MonoBehaviour
     Transform multiplyPos;
     Vector2? checkpointToLoad;
     public string scene;
-    Camera camera;
+    CameraController camera;
     Multiply mlp;
     public int characterSize { get; private set;  }
     public int characterSpeed { get; private set; }
@@ -104,7 +104,7 @@ public class GameManager : MonoBehaviour
             scene = SceneManager.GetActiveScene().name;
             LoadFromCheckpoint();
             mlp = FindAnyObjectByType<Multiply>();
-            camera = FindAnyObjectByType<Camera>();
+            camera = FindAnyObjectByType<CameraController>();
 
         }
     }

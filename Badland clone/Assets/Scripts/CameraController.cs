@@ -5,7 +5,7 @@ using UnityEngine.Rendering;
 using UnityEngine.TextCore.Text;
 using UnityEngine.UIElements;
 
-public class Camera : MonoBehaviour
+public class CameraController : MonoBehaviour
 {
     public float speed = 1f;
     public Vector3 direction = Vector3.right;

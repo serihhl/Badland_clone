@@ -18,7 +18,7 @@ public class Character : MonoBehaviour
     Rigidbody2D rb;
     Multiply mlp;
     GameManager gm;
-    Camera camera;
+    CameraController camera;
     Vector3 originalScale;
     Vector3 originalGravity;
     Vector3 originalSpeed;
@@ -31,7 +31,7 @@ public class Character : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         gm = FindAnyObjectByType<GameManager>();
         mlp = FindAnyObjectByType<Multiply>();
-        camera = FindAnyObjectByType<Camera>();
+        camera = FindAnyObjectByType<CameraController>();
 
     }
     public void flyingForward()
