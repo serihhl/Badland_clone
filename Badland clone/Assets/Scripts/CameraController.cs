@@ -37,7 +37,7 @@ public class CameraController : MonoBehaviour
         if (pos.x < edge)
         {
 
-            transform.position = new Vector3(edge, 0, -25.9f);
+            transform.position = new Vector3(edge, 0, transform.position.z);
             //-25.9f on kameran etäisyys hahmosta. pitää muttaa järkevämmäks
 
         }
