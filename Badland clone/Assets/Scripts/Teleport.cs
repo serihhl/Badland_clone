@@ -1,16 +1,23 @@
 using UnityEngine;
 
-public class Teleport : MonoBehaviour
-{
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
+public class Teleport : MonoBehaviour {
+    public bool start;
+    public bool end;
+    GameManager gm;
+    Rigidbody2D rb;
+
+    private void Start() {
+
+        gm = FindAnyObjectByType<GameManager>();
+        rb = FindAnyObjectByType<Rigidbody2D>();
+
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+    private void OnCollisionEnter2D(Collision2D collision) {
+
+        if (start == true) {
+            gm.Teleportation();
+        }
     }
+
 }

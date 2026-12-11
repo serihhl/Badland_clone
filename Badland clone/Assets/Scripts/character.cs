@@ -19,6 +19,7 @@ public class Character : MonoBehaviour
     Multiply mlp;
     GameManager gm;
     CameraController camera;
+    Teleport tp;
     Vector3 originalScale;
     Vector3 originalGravity;
     Vector3 originalSpeed;
@@ -32,6 +33,7 @@ public class Character : MonoBehaviour
         gm = GameManager.instance;
         mlp = FindAnyObjectByType<Multiply>();
         camera = FindAnyObjectByType<CameraController>();
+        tp = FindAnyObjectByType<Teleport>();
 
     }
     public void flyingForward()
@@ -84,6 +86,15 @@ public class Character : MonoBehaviour
         Destroy(gameObject);
         Debug.Log("died");
         gm.CharacterDied(this);
+    }
+
+    public void Teleported() {
+
+        print("teleported out");
+        var endRb = tp.GetComponent<Rigidbody2D>();
+        var endPos = endRb.position;
+        transform.position = new Vector3();
+
     }
 
 }
