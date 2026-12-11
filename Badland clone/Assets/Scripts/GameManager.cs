@@ -134,7 +134,7 @@ public class GameManager : MonoBehaviour
     }
     public void Death()
     {
-        Destroy(gameObject);
+        //Destroy(gameObject);
         
         Debug.Log("died");
     }

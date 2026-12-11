@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5c044d36a49239a4e95c16e4189043e3
+guid: 72382e6374b12e6439340ad85218dae3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1158296728029632933
-    second: purple version_0
+      213: 344876769924352933
+    second: ice wizard_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,23 +102,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: purple version_0
+      name: ice wizard_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1500
-        height: 1500
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 476
+        y: 431
+        width: 476
+        height: 654
+      alignment: 9
+      pivot: {x: 0.50738204, y: 0.47717482}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5a914babcb8131010800000000000000
-      internalID: 1158296728029632933
+      spriteID: 5ab00a2589f39c400800000000000000
+      internalID: 344876769924352933
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: db8ae340d591c4b43abecf35ada6f52d
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      purple version_0: 1158296728029632933
+      ice wizard_0: 344876769924352933
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
