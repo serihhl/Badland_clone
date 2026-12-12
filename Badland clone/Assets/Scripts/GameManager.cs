@@ -23,8 +23,8 @@ public partial class GameManager : MonoBehaviour
     Teleport tp;
     public int characterSize { get; private set;  }
     public int characterSpeed { get; private set; }
-
     public int howMany;
+
     private void Awake()
     {
         if (instance == null)
@@ -42,6 +42,7 @@ public partial class GameManager : MonoBehaviour
         checkpointToLoad = newCheck;
         Debug.Log("new checkpoint found");
     }
+
     void Update()
     {
         if (Keyboard.current.lKey.wasPressedThisFrame)
@@ -60,6 +61,7 @@ public partial class GameManager : MonoBehaviour
         var gms = FindObjectsByType<GameManager>();
         howMany = gms.Length;
     }
+
     public void LoadFromCheckpoint()
     {
         StartCoroutine(LoadCoroutine());
@@ -87,6 +89,7 @@ public partial class GameManager : MonoBehaviour
         characters.Add(cha.GetComponent<Character>());
         cha.transform.position = checkpointToLoad.Value;
     }
+
     public void LoadScene(string newScene)
     {
         scene = newScene;
@@ -132,9 +135,16 @@ public partial class GameManager : MonoBehaviour
             {
                 rightmost = c.transform.position;
             }
-
         }
         return rightmost;
+    }
+
+    public Vector3? CharacterOverEdge() {
+        Vector3? chaPos = null;
+        foreach (var c in characters) {
+            chaPos = c.transform.position;
+        }
+        return chaPos;
     }
 
     public void CharacterDied(Character c)
@@ -146,10 +156,7 @@ public partial class GameManager : MonoBehaviour
             print("last character died");
             LoadFromCheckpoint();
         }
-        //TODO vika hahmo dead?
-
     }
-   
 
     public void PickUpActivated(PickUpItemType pickup) {
 
