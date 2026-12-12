@@ -86,7 +86,7 @@ public class CameraController : MonoBehaviour
     public void CameraSpeedChanged() {
 
         print("camera item activated");
-        speed = speed * (1 + gm.cameraSpeed * 5f);
+        speed = speed * (1 + gm.cameraSpeed * 5f); // ei toimi :(
 
     }
     public void Stop()
