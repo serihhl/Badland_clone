@@ -88,7 +88,7 @@ public class CameraController : MonoBehaviour
 
         print("camera item activated");
         gm = FindAnyObjectByType<GameManager>();
-        cameraMovePos.x = cameraMovePos.x * (1 + gm.cameraSpeed * 5f); // ei toimi :(
+        // cameraMovePos.x = cameraMovePos.x * (1 + gm.cameraSpeed * 5f); // ei toimi :(
 
     }
     public void Stop()
