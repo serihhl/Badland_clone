@@ -58,7 +58,8 @@ public class CameraController : MonoBehaviour
             var c = chaPos.Value;
             if (c.x - newPos.x < deathEdge) {
                 print("character over edge");
-                //cha.Death();   NULLREFERENCE????
+                cha = FindAnyObjectByType<Character>();
+                cha.Death();   
             }
         }
 
