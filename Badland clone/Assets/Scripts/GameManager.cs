@@ -23,6 +23,7 @@ public partial class GameManager : MonoBehaviour
     Teleport tp;
     public int characterSize { get; private set;  }
     public int characterSpeed { get; private set; }
+    public int cameraSpeed { get; private set; }
     public int howMany;
 
     private void Awake()
@@ -167,12 +168,20 @@ public partial class GameManager : MonoBehaviour
             print("Smaller");
             characterSize--;
         } else if (pickup == PickUpItemType.FasterChar) {
-            print("Faster");
+            print("Faster character");
             characterSpeed++;
         } else if (pickup == PickUpItemType.SlowerChar) {
-            print("Slower");
+            print("Slower character");
             characterSpeed--;
-        }            
+        } else if (pickup == PickUpItemType.FasterCam) {
+            print("Faster camera");
+            cameraSpeed++;
+            camera.CameraSpeedChanged();
+        } else if (pickup == PickUpItemType.SlowerCam) {
+            print("Slower camera");
+            cameraSpeed--;
+            camera.CameraSpeedChanged();
+        }
         foreach(Character cha in characters) {
                 cha.SizeSpeedValuesChanged();
             }

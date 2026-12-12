@@ -7,7 +7,7 @@ using UnityEngine.UIElements;
 
 public class CameraController : MonoBehaviour
 {
-    public float speed = 1f;
+    public float speed = 5f;
     public Vector3 direction = Vector3.right;
     public Transform character;
     public float plusDx = 2f;
@@ -81,6 +81,13 @@ public class CameraController : MonoBehaviour
         //    p.x = speed * Time.deltaTime;
         //    transform.position += direction * p.x;
         //}
+    }
+
+    public void CameraSpeedChanged() {
+
+        print("camera item activated");
+        speed = speed * (1 + gm.cameraSpeed * 5f);
+
     }
     public void Stop()
     {
