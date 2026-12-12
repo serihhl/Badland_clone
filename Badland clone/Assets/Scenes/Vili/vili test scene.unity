@@ -564,17 +564,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: Main Camera (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 5340168165036875351, guid: 132c83db651df854385dceea0b480fda, type: 3}
-      propertyPath: chapos
-      value: -33.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5340168165036875351, guid: 132c83db651df854385dceea0b480fda, type: 3}
-      propertyPath: plusDx
-      value: 34
-      objectReference: {fileID: 0}
-    - target: {fileID: 5340168165036875351, guid: 132c83db651df854385dceea0b480fda, type: 3}
-      propertyPath: deathpos
-      value: -36
+    - target: {fileID: 3247429210508544268, guid: 132c83db651df854385dceea0b480fda, type: 3}
+      propertyPath: m_ClearFlags
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8520920174372084615, guid: 132c83db651df854385dceea0b480fda, type: 3}
       propertyPath: m_LocalPosition.x
