@@ -21,6 +21,7 @@ public partial class GameManager : MonoBehaviour
     CameraController camera;
     Multiply mlp;
     Teleport tp;
+    Door door;
     public int characterSize { get; private set;  }
     public int characterSpeed { get; private set; }
     public int cameraSpeed { get; private set; }
@@ -121,6 +122,7 @@ public partial class GameManager : MonoBehaviour
             mlp = FindAnyObjectByType<Multiply>();
             camera = FindAnyObjectByType<CameraController>();
             tp = FindAnyObjectByType<Teleport>();
+            door = FindAnyObjectByType<Door>();
 
         }
     }

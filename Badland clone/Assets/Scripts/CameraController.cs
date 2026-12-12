@@ -18,11 +18,14 @@ public class CameraController : MonoBehaviour
      public bool stopping = false;
     Character cha;
     GameManager gm;
+    Vector3 originalSpeed;
+
     private void Start() {
 
         cha = FindAnyObjectByType<Character>();
         gm = GameManager.instance; //FindAnyObjectByType<GameManager>();
         cameraMovePos = transform.position;
+        originalSpeed = Vector3.right;
     }
 
     private void Update()
@@ -86,7 +89,7 @@ public class CameraController : MonoBehaviour
     public void CameraSpeedChanged() {
 
         print("camera item activated");
-        speed = speed * (1 + gm.cameraSpeed * 5f); // ei toimi :(
+        originalSpeed = originalSpeed * (1 + gm.cameraSpeed * 5f); // ei toimi :(
 
     }
     public void Stop()
