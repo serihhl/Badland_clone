@@ -57,7 +57,9 @@ public class CameraController : MonoBehaviour
         else {
             var c = chaPos.Value;
             if (c.x - newPos.x < deathEdge) {
-                //cha.Death();   NULLREFERENCE????
+                print("character over edge");
+                cha = FindAnyObjectByType<Character>();
+                cha.Death();   
             }
         }
 
@@ -87,7 +89,7 @@ public class CameraController : MonoBehaviour
 
     //private void OnDrawGizmos() {
 
-    //    //piirrä mis death ja cha pos menee
+    //    //piirrï¿½ mis death ja cha pos menee
     //    var chaposVector = new Vector3(chapos, 0, 0);
     //    var deathposVector = new Vector3(deathpos, 0, 0);
     //    Gizmos.DrawLine(chaposVector, deathposVector);

@@ -156,7 +156,7 @@ MonoBehaviour:
   speed: 2.5
   direction: {x: 1, y: 0, z: 0}
   character: {fileID: 5628026134877144062, guid: c49935dbd12afea439ed5d1cd6e32a51, type: 3}
-  plusDx: 12
+  plusDx: 34
   deathEdge: -19.5
   cameraMovePos: {x: 0, y: 0, z: 0}
   stopping: 0
@@ -215,7 +215,7 @@ Camera:
   m_GameObject: {fileID: 5065084386705224600}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 2
+  m_ClearFlags: 4
   m_BackGroundColor: {r: 0, g: 0, b: 0, a: 1}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
@@ -272,7 +272,7 @@ MonoBehaviour:
   m_RenderShadows: 0
   m_RequiresDepthTextureOption: 2
   m_RequiresOpaqueTextureOption: 2
-  m_CameraType: 0
+  m_CameraType: 1
   m_Cameras:
   - {fileID: 3247429210508544268}
   m_RendererIndex: -1
