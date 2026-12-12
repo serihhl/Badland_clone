@@ -3440,11 +3440,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1476099728002078008, guid: f964d178e60d37946a092255b926e3b3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 11.78
+      value: 14.47
       objectReference: {fileID: 0}
     - target: {fileID: 1476099728002078008, guid: f964d178e60d37946a092255b926e3b3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.2
+      value: -6.5
       objectReference: {fileID: 0}
     - target: {fileID: 1476099728002078008, guid: f964d178e60d37946a092255b926e3b3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7930,15 +7930,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8880134717367868662, guid: b89f6aea2839c604f92683f4559e41e9, type: 3}
       propertyPath: m_BreakForce
-      value: 250
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 8880134717367868662, guid: b89f6aea2839c604f92683f4559e41e9, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -7.239998
+      value: -7.2400007
       objectReference: {fileID: 0}
     - target: {fileID: 8880134717367868662, guid: b89f6aea2839c604f92683f4559e41e9, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.0000057702186
+      value: -0.0000016028386
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
