@@ -21,10 +21,8 @@ public partial class GameManager : MonoBehaviour
     CameraController camera;
     Multiply mlp;
     Teleport tp;
-    Door door;
     public int characterSize { get; private set;  }
     public int characterSpeed { get; private set; }
-    public int cameraSpeed { get; private set; }
     public int howMany;
 
     private void Awake()
@@ -122,7 +120,6 @@ public partial class GameManager : MonoBehaviour
             mlp = FindAnyObjectByType<Multiply>();
             camera = FindAnyObjectByType<CameraController>();
             tp = FindAnyObjectByType<Teleport>();
-            door = FindAnyObjectByType<Door>();
 
         }
     }
@@ -170,20 +167,12 @@ public partial class GameManager : MonoBehaviour
             print("Smaller");
             characterSize--;
         } else if (pickup == PickUpItemType.FasterChar) {
-            print("Faster character");
+            print("Faster");
             characterSpeed++;
         } else if (pickup == PickUpItemType.SlowerChar) {
-            print("Slower character");
+            print("Slower");
             characterSpeed--;
-        } else if (pickup == PickUpItemType.FasterCam) {
-            print("Faster camera");
-            cameraSpeed++;
-            camera.CameraSpeedChanged();
-        } else if (pickup == PickUpItemType.SlowerCam) {
-            print("Slower camera");
-            cameraSpeed--;
-            camera.CameraSpeedChanged();
-        }
+        }            
         foreach(Character cha in characters) {
                 cha.SizeSpeedValuesChanged();
             }
