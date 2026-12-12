@@ -51,7 +51,7 @@ public partial class GameManager : MonoBehaviour
         }
         if (Keyboard.current.pKey.wasPressedThisFrame)
         {
-            SceneManager.LoadScene(2);
+            SceneManager.LoadScene(3);
         }
         if (Keyboard.current.aKey.wasPressedThisFrame)
         {
