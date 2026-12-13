@@ -11,7 +11,7 @@ public class CrushingPlatform : MonoBehaviour
 
     void Start() {
 
-        originalPosition = transform.localPosition.y * direction;
+        originalPosition = transform.localPosition * direction;
 
     }
 
@@ -25,7 +25,7 @@ public class CrushingPlatform : MonoBehaviour
     private void Update() {
 
         transform.position = Vector3.MoveTowards(
-                transform.position, originalPosition, movingTime);
+                direction, originalPosition, movingTime * Time.deltaTime);
         //var newPos = originalPosition.y * direction;
         //if (isActivated == true) {
         //    transform.position = newPos;

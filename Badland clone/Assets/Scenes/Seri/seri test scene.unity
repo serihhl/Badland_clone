@@ -457,7 +457,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5568526752419043109, guid: 250cdccf16d97e7458250b51744e69f1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -23.39113
+      value: -21.38
       objectReference: {fileID: 0}
     - target: {fileID: 5568526752419043109, guid: 250cdccf16d97e7458250b51744e69f1, type: 3}
       propertyPath: m_LocalPosition.y
@@ -683,11 +683,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4405347570163659425, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.21
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4405347570163659425, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.11
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4525535969216827464, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: m_Offset.x
@@ -755,7 +755,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6976204456997201306, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.20999956
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6976204456997201306, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: m_LocalPosition.y
@@ -763,11 +763,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7078026522002697514, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.099999905
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7078026522002697514, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.25
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7516814058393376988, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: movingTime
@@ -779,7 +779,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7841132179100092721, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7841132179100092721, guid: b1819bb411fa16f4690d24078c9dd853, type: 3}
       propertyPath: m_LocalPosition.y
