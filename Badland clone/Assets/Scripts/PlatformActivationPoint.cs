@@ -1,20 +1,19 @@
 using UnityEngine;
 
-public class Fallingpoint : MonoBehaviour
+public class PlatformActivationPoint : MonoBehaviour
 {
-
-    Fallingspike spike;
+    CrushingPlatform pf;
 
     private void Start() {
 
-        spike = FindAnyObjectByType<Fallingspike>();
+        pf = FindAnyObjectByType<CrushingPlatform>();
 
     }
 
     void OnTriggerEnter2D(Collider2D collision) {
 
         if (collision.CompareTag("Player")) {
-            spike.SpikeActivated();
+            pf.PlatformActivated();
         }
     }
 }
