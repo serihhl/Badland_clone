@@ -147,6 +147,7 @@ MonoBehaviour:
   angularDampingFactor: 1
   autoSteerFactor: 90
   DeathTimer: 1.5
+  animator: {fileID: 243679068405974020}
 --- !u!50 &5314148411221485417
 Rigidbody2D:
   serializedVersion: 5
