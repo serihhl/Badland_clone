@@ -15,12 +15,15 @@ public class Character : MonoBehaviour
     float spinTimer = 0f;
     public float autoSteerFactor;
     public float DeathTimer = 0f;
+    [SerializeField] float pullForce = 15f;
+    float ogGravityScale;
     Rigidbody2D rb;
     Multiply mlp;
     GameManager gm;
     CameraController camera;
     Teleport tp;
     Bomb bomb;
+    PickUpItems pui;
     Vector3 originalScale;
     Vector3 originalGravity;
     Vector3 originalSpeed;
@@ -38,6 +41,7 @@ public class Character : MonoBehaviour
         tp = FindAnyObjectByType<Teleport>();
         bomb = FindAnyObjectByType<Bomb>();
         animator = GetComponent<Animator>();
+        pui = FindAnyObjectByType<PickUpItems>();
 
     }
     public void flyingForward()
@@ -71,6 +75,10 @@ public class Character : MonoBehaviour
         if (rb.bodyType != RigidbodyType2D.Kinematic)
             rb.SetRotation(rot);
 
+        if (rb == null) return;
+        Vector2 direction = ((Vector2)transform.position - rb.position).normalized;
+        rb.AddForce(direction * pullForce, ForceMode2D.Force);
+
     }
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
@@ -84,10 +92,9 @@ public class Character : MonoBehaviour
             gameObject.transform.SetParent(collision.gameObject.transform);
 
             Invoke("Death", DeathTimer);
-            
-            
         }
     }
+
     public void Death()
     {
         Destroy(gameObject);
@@ -103,4 +110,14 @@ public class Character : MonoBehaviour
         transform.position = new Vector3(endPos.x + 2, endPos.y, 0);
     }
 
+    private void OnTriggerEnter2D(Collider2D other) {
+
+        if (!other.CompareTag("PickupItem")) return;
+        rb = other.attachedRigidbody;
+        if (rb == null) return;
+
+        ogGravityScale = rb.gravityScale;
+        rb.gravityScale = 0;
+
+    }
 }
