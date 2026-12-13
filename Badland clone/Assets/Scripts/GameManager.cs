@@ -166,6 +166,7 @@ public partial class GameManager : MonoBehaviour
 
         if (pickup == PickUpItemType.BiggerChar) {
             print("Bigger");
+            AudioFW.Play("potion sound");
             characterSize++;
         } else if (pickup == PickUpItemType.SmallerChar) {
             print("Smaller");
