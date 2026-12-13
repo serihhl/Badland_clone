@@ -58,6 +58,10 @@ public partial class GameManager : MonoBehaviour
             multiplyPos = characters[0].transform;
             MultiplyItem();
         }
+        if (Keyboard.current.mKey.wasPressedThisFrame)
+        {
+            character.animator.Play("lasered character");
+        }
         var gms = FindObjectsByType<GameManager>();
         howMany = gms.Length;
     }
