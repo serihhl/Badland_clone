@@ -24,6 +24,7 @@ public class Character : MonoBehaviour
     Vector3 originalScale;
     Vector3 originalGravity;
     Vector3 originalSpeed;
+    public Animator animator;
 
 
     void Start()
@@ -36,6 +37,7 @@ public class Character : MonoBehaviour
         camera = FindAnyObjectByType<CameraController>();
         tp = FindAnyObjectByType<Teleport>();
         bomb = FindAnyObjectByType<Bomb>();
+        animator = GetComponent<Animator>();
 
     }
     public void flyingForward()
@@ -73,6 +75,7 @@ public class Character : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
         if (collision.gameObject.CompareTag("Damaging")) {
+            animator.Play("lasered character");
             Death();
 
         } else if (collision.gameObject.CompareTag("Spikeball")) {
@@ -81,6 +84,7 @@ public class Character : MonoBehaviour
             gameObject.transform.SetParent(collision.gameObject.transform);
 
             Invoke("Death", DeathTimer);
+            
             
         }
     }
