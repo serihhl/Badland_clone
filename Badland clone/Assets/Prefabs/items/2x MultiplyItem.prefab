@@ -106,7 +106,7 @@ GameObject:
   - component: {fileID: 2761661949295862095}
   m_Layer: 0
   m_Name: 2x MultiplyItem
-  m_TagString: Untagged
+  m_TagString: PickupItem
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
