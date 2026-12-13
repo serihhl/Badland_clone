@@ -6,11 +6,12 @@ TagManager:
   tags:
   - Damaging
   - Spikeball
+  - Falling
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Falling
   - Water
   - UI
   - player
