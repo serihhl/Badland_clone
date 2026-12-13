@@ -8135,7 +8135,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8880134717367868662, guid: b89f6aea2839c604f92683f4559e41e9, type: 3}
       propertyPath: m_BreakForce
-      value: 100
+      value: 125
       objectReference: {fileID: 0}
     - target: {fileID: 8880134717367868662, guid: b89f6aea2839c604f92683f4559e41e9, type: 3}
       propertyPath: m_ConnectedAnchor.x
