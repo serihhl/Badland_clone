@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.TextCore.Text;
+using UnityEngine.Windows;
 
 public class CrushingPlatform : MonoBehaviour
 {
@@ -19,16 +20,14 @@ public class CrushingPlatform : MonoBehaviour
 
         print("Platform activated");
         isActivated = true;
+        //transform.position += originalPosition * movingTime * Time.deltaTime;
 
     }
 
     private void Update() {
 
-        transform.position = Vector3.MoveTowards(
-                direction, originalPosition, movingTime * Time.deltaTime);
-        //var newPos = originalPosition.y * direction;
-        //if (isActivated == true) {
-        //    transform.position = newPos;
-        //}
+        if (isActivated == true) {
+            transform.position += originalPosition * movingTime * Time.deltaTime;
+        }
     }
 }
