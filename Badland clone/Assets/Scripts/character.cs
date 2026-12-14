@@ -8,11 +8,12 @@ using UnityEngine.InputSystem;
 public class Character : MonoBehaviour
 {
     public float accelerationFactor = 5f;
+    public float newMass = 0.4f;
+    public float newGrav = 0.2f;
     public float freeSpinTime = 2f;
     public float acceleration = 5f;
     public float maxSpeed = 10f;
     public float maxSpeedForReal = 20f;
-
     public Vector2 direction = Vector2.up;
     public float angularVelocity = 1f;
     public float angularDampingFactor = 1f;
@@ -26,14 +27,13 @@ public class Character : MonoBehaviour
     Teleport tp;
     Bomb bomb;
     Vector3 originalScale;
-    Vector3 originalGravity;
-    Vector3 originalSpeed;
+    public float originalMass;
+    public float originalGrav;
     public Animator animator;
 
 
     void Start()
     {
-        rb = GetComponent<Rigidbody2D>();
         mlp = FindAnyObjectByType<Multiply>();
         camera = FindAnyObjectByType<CameraController>();
         tp = FindAnyObjectByType<Teleport>();
@@ -44,9 +44,11 @@ public class Character : MonoBehaviour
 
     private void Awake() {
 
-        originalScale = transform.localScale;
-        originalGravity = Physics2D.gravity;
         gm = GameManager.instance;
+        rb = GetComponent<Rigidbody2D>();
+        originalScale = transform.localScale;
+        originalMass = rb.mass;
+        originalGrav = rb.gravityScale;
 
     }
 
@@ -61,9 +63,9 @@ public class Character : MonoBehaviour
 
     public void SizeSpeedValuesChanged() {
 
-        transform.localScale = originalScale * (1 + gm.characterSize * 0.1f);
-        //Physics2D.gravity = originalGravity * (1 + gm.characterSize * 0.15f);
-        //direction = direction.normalized * (1 + gm.characterSpeed * 0.2f);
+        transform.localScale = originalScale * (1 + gm.characterSize * 0.15f);
+        rb.mass = originalMass * (1 + gm.characterSize * newMass);
+        rb.gravityScale = originalGrav * (1 + gm.characterSize * newGrav);
 
     }
 
