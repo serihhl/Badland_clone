@@ -79,7 +79,7 @@ public class Character : MonoBehaviour
             //flyingForward();
             newVelocity += finalAcceleration * Time.deltaTime * direction.normalized;
             // TODO: clamp!
-            AudioFW.Play("moving sound");
+            AudioFW.Play("flyyyy");
             if (newVelocity.magnitude > maxSpeed)
                 newVelocity = newVelocity.normalized * maxSpeed;
         } else {
