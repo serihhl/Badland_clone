@@ -15,7 +15,7 @@ public class Multiply : MonoBehaviour
         //    Debug.LogError("WTF " + gms.Length);
         //gm = gms[0];
     }
-        private void OnTriggerEnter2D(Collider2D collision)
+        public void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Player"))
         {

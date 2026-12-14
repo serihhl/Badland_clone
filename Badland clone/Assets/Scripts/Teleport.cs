@@ -8,7 +8,7 @@ public class Teleport : MonoBehaviour {
 
     private void Start() {
 
-        gm = FindAnyObjectByType<GameManager>();
+        gm = GameManager.instance;
         rb = FindAnyObjectByType<Rigidbody2D>();
 
     }
@@ -16,7 +16,7 @@ public class Teleport : MonoBehaviour {
     private void OnCollisionEnter2D(Collision2D collision) {
 
         if (start == true) {
-            gm.TeleportationIn();
+            //gm.TeleportationIn();
         }
     }
 

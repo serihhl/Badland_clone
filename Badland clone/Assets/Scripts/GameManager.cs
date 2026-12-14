@@ -48,10 +48,10 @@ public partial class GameManager : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current.sKey.wasPressedThisFrame)
-        {
-            AudioFW.Play("bomb sound");
-        }
+        //if (Keyboard.current.sKey.wasPressedThisFrame)
+        //{
+        //    AudioFW.Play("bomb sound");
+        //}
         if (Keyboard.current.lKey.wasPressedThisFrame)
         {
             LoadFromCheckpoint();
@@ -60,15 +60,15 @@ public partial class GameManager : MonoBehaviour
         {
             SceneManager.LoadScene(3);
         }
-        if (Keyboard.current.aKey.wasPressedThisFrame)
-        {
-            multiplyPos = characters[0].transform;
-            MultiplyItem();
-        }
-        if (Keyboard.current.mKey.wasPressedThisFrame)
-        {
-            character.animator.Play("lasered character");
-        }
+        //if (Keyboard.current.aKey.wasPressedThisFrame)
+        //{
+        //    multiplyPos = characters[0].transform;
+        //    MultiplyItem();
+        //}
+        //if (Keyboard.current.mKey.wasPressedThisFrame)
+        //{
+        //    character.animator.Play("lasered character");
+        //}
         var gms = FindObjectsByType<GameManager>();
         howMany = gms.Length;
 
@@ -76,6 +76,7 @@ public partial class GameManager : MonoBehaviour
         {
            if (characters[i].transform.position.x < camera.transform.position.x + camera.deathEdge)
             {
+                AudioFW.Play("outside screen");
                 characters[i].Death();
                 i--;
             }
@@ -136,7 +137,7 @@ public partial class GameManager : MonoBehaviour
     }
     public void MultiplyItem()
     {
-        Character existingCha = FindAnyObjectByType<Character>(); 
+        var existingCha = FindAnyObjectByType<Character>();
         // TODO : specific character
        
         var clone = Instantiate(characterPrefab);
@@ -180,15 +181,15 @@ public partial class GameManager : MonoBehaviour
         return rightmost;
     }
 
-    public Vector3? CharacterOverEdge() {
-        Vector3? chaPos = null;
-        foreach (var c in characters) {
+    //public Vector3? CharacterOverEdge() {
+    //    Vector3? chaPos = null;
+    //    foreach (var c in characters) {
            
-                chaPos = c.transform.position;
-                print("found the one left behind!!");
-        }
-        return chaPos;
-    }
+    //            chaPos = c.transform.position;
+    //            print("found the one left behind!!");
+    //    }
+    //    return chaPos;
+    //}
 
     public void CharacterDied(Character c)
     {
@@ -228,12 +229,12 @@ public partial class GameManager : MonoBehaviour
             }
     }
 
-    public void TeleportationIn() {
+    //public void TeleportationIn() {
 
-        print("teleported in");
+    //    print("teleported in");
 
-        foreach(Character cha in characters) {
-            cha.Teleported();
-        }
-    }
+    //    foreach(Character cha in characters) {
+    //        cha.Teleported();
+    //    }
+    //}
 }

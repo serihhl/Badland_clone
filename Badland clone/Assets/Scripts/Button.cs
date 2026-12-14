@@ -12,13 +12,14 @@ public class Button : MonoBehaviour
 
         rb = GetComponent<Rigidbody2D>();
         door = FindAnyObjectByType<Door>();
-        gm = FindAnyObjectByType<GameManager>();
+        gm = GameManager.instance;
 
     }
 
     private void OnCollisionEnter2D(Collision2D collision) {
 
         print("button pressed");
+        AudioFW.Play("Button");
         rb.transform.localPosition = direction;
         door.Open();
 
