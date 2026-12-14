@@ -132,7 +132,7 @@ public partial class GameManager : MonoBehaviour
         }
         //clone.layer = LayerMask.NameToLayer("player");
         //clone.tag = "Player";
-        multiplyPos = characters[0].transform;
+       
         clone.transform.position = multiplyPos.position;
 
     }
