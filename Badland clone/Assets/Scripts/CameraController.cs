@@ -91,12 +91,5 @@ public class CameraController : MonoBehaviour
         stopping = true;
     }
 
-    //private void OnDrawGizmos() {
-
-    //    //piirr� mis death ja cha pos menee
-    //    var chaposVector = new Vector3(chapos, 0, 0);
-    //    var deathposVector = new Vector3(deathpos, 0, 0);
-    //    Gizmos.DrawLine(chaposVector, deathposVector);
-    //}
 
 }
