@@ -50,6 +50,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   accelerationFactor: 0.2
+  newMass: 0.2
+  newGrav: 0.2
   freeSpinTime: 1
   acceleration: 50
   maxSpeed: 20
@@ -59,6 +61,8 @@ MonoBehaviour:
   angularDampingFactor: 1
   autoSteerFactor: 90
   DeathTimer: 1.5
+  originalMass: 0
+  originalGrav: 0
   animator: {fileID: 0}
 --- !u!50 &5666803474619181454
 Rigidbody2D:
