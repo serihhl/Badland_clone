@@ -8,7 +8,7 @@ public class Teleport : MonoBehaviour {
 
     private void Start() {
 
-        gm = FindAnyObjectByType<GameManager>();
+        gm = GameManager.instance;
         rb = FindAnyObjectByType<Rigidbody2D>();
 
     }
