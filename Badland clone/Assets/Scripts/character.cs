@@ -7,8 +7,12 @@ using UnityEngine.InputSystem;
 [SelectionBase]
 public class Character : MonoBehaviour
 {
+    public float accelerationFactor = 5f;
     public float freeSpinTime = 2f;
-    public float speed = 5f;
+    public float acceleration = 5f;
+    public float maxSpeed = 10f;
+    public float maxSpeedForReal = 20f;
+
     public Vector2 direction = Vector2.up;
     public float angularVelocity = 1f;
     public float angularDampingFactor = 1f;
@@ -55,30 +59,37 @@ public class Character : MonoBehaviour
         }
     }
 
-    public void flyingForward()
-    {
-        //rb.AddForce(direction.normalized * speed);          <- to fix bomb direction?
-        rb.linearVelocity = direction.normalized * speed;
-    }
-
     public void SizeSpeedValuesChanged() {
 
         transform.localScale = originalScale * (1 + gm.characterSize * 0.1f);
-        Physics2D.gravity = originalGravity * (1 + gm.characterSize * 0.15f);
-        direction = direction.normalized * (1 + gm.characterSpeed * 0.2f);
+        //Physics2D.gravity = originalGravity * (1 + gm.characterSize * 0.15f);
+        //direction = direction.normalized * (1 + gm.characterSpeed * 0.2f);
 
     }
 
     void FixedUpdate()
     {
+        var newVelocity = rb.linearVelocity;
+        var finalAcceleration = acceleration * (1 + gm.characterSpeed * accelerationFactor);
+
         if (Keyboard.current.spaceKey.isPressed)
         {
-            flyingForward();
+            //flyingForward();
+            newVelocity += finalAcceleration * Time.deltaTime * direction.normalized;
+            // TODO: clamp!
             AudioFW.Play("moving sound");
+            if (newVelocity.magnitude > maxSpeed)
+                newVelocity = newVelocity.normalized * maxSpeed;
+        } else {
+            if (newVelocity.magnitude > maxSpeedForReal)
+                newVelocity = newVelocity.normalized * maxSpeedForReal;
         }
+
         if (rb.bodyType == RigidbodyType2D.Kinematic) {
             rb.linearVelocity = Vector2.zero;
             rb.angularVelocity = 0;
+        } else {
+            rb.linearVelocity = newVelocity;
         }
         spinTimer += Time.deltaTime;
         rb.angularDamping = spinTimer * angularDampingFactor;
