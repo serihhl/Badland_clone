@@ -89,8 +89,13 @@ public class Character : MonoBehaviour
     }
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
-        if (collision.gameObject.CompareTag("Damaging")) {
+        if (collision.gameObject.CompareTag("Laser"))
+        {
             animator.Play("lasered character");
+            Invoke("Death", DeathTimer);
+        }
+        if (collision.gameObject.CompareTag("Damaging")) {
+            animator.Play("exploding character");
             Invoke("Death", DeathTimer);
 
         } else if (collision.gameObject.CompareTag("Spikeball")) {
