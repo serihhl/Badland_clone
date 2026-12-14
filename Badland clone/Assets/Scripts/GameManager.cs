@@ -20,10 +20,11 @@ public partial class GameManager : MonoBehaviour
     public string scene;
     CameraController camera;
     Multiply mlp;
+    Teleport tp;
     public int characterSize { get; private set;  }
     public int characterSpeed { get; private set; }
-
     public int howMany;
+
     private void Awake()
     {
         if (instance == null)
@@ -41,6 +42,7 @@ public partial class GameManager : MonoBehaviour
         checkpointToLoad = newCheck;
         Debug.Log("new checkpoint found");
     }
+
     void Update()
     {
         if (Keyboard.current.lKey.wasPressedThisFrame)
@@ -49,16 +51,21 @@ public partial class GameManager : MonoBehaviour
         }
         if (Keyboard.current.pKey.wasPressedThisFrame)
         {
-            SceneManager.LoadScene(2);
+            SceneManager.LoadScene(3);
         }
         if (Keyboard.current.aKey.wasPressedThisFrame)
         {
             multiplyPos = characters[0].transform;
             MultiplyItem();
         }
+        if (Keyboard.current.mKey.wasPressedThisFrame)
+        {
+            character.animator.Play("lasered character");
+        }
         var gms = FindObjectsByType<GameManager>();
         howMany = gms.Length;
     }
+
     public void LoadFromCheckpoint()
     {
         StartCoroutine(LoadCoroutine());
@@ -82,13 +89,11 @@ public partial class GameManager : MonoBehaviour
             if (checkpointToLoad == null)
                 Debug.LogError("No starting checkpoint");
         }
-        mlp = FindAnyObjectByType<Multiply>();
-        camera = FindAnyObjectByType<CameraController>();
-
         var cha = Instantiate(characterPrefab);
         characters.Add(cha.GetComponent<Character>());
         cha.transform.position = checkpointToLoad.Value;
     }
+
     public void LoadScene(string newScene)
     {
         scene = newScene;
@@ -116,6 +121,9 @@ public partial class GameManager : MonoBehaviour
         {
             scene = SceneManager.GetActiveScene().name;
             LoadFromCheckpoint();
+            mlp = FindAnyObjectByType<Multiply>();
+            camera = FindAnyObjectByType<CameraController>();
+            tp = FindAnyObjectByType<Teleport>();
 
         }
     }
@@ -131,9 +139,16 @@ public partial class GameManager : MonoBehaviour
             {
                 rightmost = c.transform.position;
             }
-
         }
         return rightmost;
+    }
+
+    public Vector3? CharacterOverEdge() {
+        Vector3? chaPos = null;
+        foreach (var c in characters) {
+            chaPos = c.transform.position;
+        }
+        return chaPos;
     }
 
     public void CharacterDied(Character c)
@@ -143,18 +158,15 @@ public partial class GameManager : MonoBehaviour
         if (characters.Count == 0)
         {
             print("last character died");
-            camera.Stop();
-            Invoke("LoadFromCheckpoint", 3f);
+            LoadFromCheckpoint();
         }
-        //TODO vika hahmo dead?
-
     }
-
 
     public void PickUpActivated(PickUpItemType pickup) {
 
         if (pickup == PickUpItemType.BiggerChar) {
             print("Bigger");
+            AudioFW.Play("potion sound");
             characterSize++;
         } else if (pickup == PickUpItemType.SmallerChar) {
             print("Smaller");
@@ -169,5 +181,14 @@ public partial class GameManager : MonoBehaviour
         foreach(Character cha in characters) {
                 cha.SizeSpeedValuesChanged();
             }
+    }
+
+    public void TeleportationIn() {
+
+        print("teleported in");
+
+        foreach(Character cha in characters) {
+            cha.Teleported();
+        }
     }
 }

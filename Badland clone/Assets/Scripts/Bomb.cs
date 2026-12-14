@@ -17,7 +17,7 @@ public class Bomb : MonoBehaviour
 
     }
 
-    void Explosion() {
+    public void Explosion() {
 
         Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, radius);
 

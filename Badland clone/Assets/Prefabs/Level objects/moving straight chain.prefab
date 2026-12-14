@@ -75,18 +75,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2249109345646224820}
     m_Modifications:
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_Mass
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_BodyType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_IncludeLayers.m_Bits
-      value: 512
-      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part (2)
@@ -105,11 +93,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.03999996
+      value: -0.01
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.3
+      value: -4.28
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -146,6 +134,22 @@ PrefabInstance:
     - target: {fileID: 6315424045553238267, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_SortingOrder
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6752692660587698105, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_Mass
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_IncludeLayers.m_Bits
+      value: 512
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
@@ -180,7 +184,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.048624855, y: -2.2853258}
+  m_ConnectedAnchor: {x: 0.016207635, y: -2.2204938}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -202,7 +206,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 5
+  m_Mass: 0.5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -230,18 +234,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2249109345646224820}
     m_Modifications:
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_Mass
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_BodyType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_IncludeLayers.m_Bits
-      value: 512
-      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part
@@ -260,11 +252,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.03999996
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -10.300001
+      value: -10.11
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -301,6 +293,22 @@ PrefabInstance:
     - target: {fileID: 6315424045553238267, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_SortingOrder
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6752692660587698105, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_Mass
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_IncludeLayers.m_Bits
+      value: 512
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
@@ -335,7 +343,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.048624855, y: -2.2853262}
+  m_ConnectedAnchor: {x: -0.048624855, y: -2.2367024}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -357,7 +365,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 5
+  m_Mass: 0.5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -385,18 +393,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2249109345646224820}
     m_Modifications:
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_Mass
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_BodyType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_IncludeLayers.m_Bits
-      value: 512
-      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part (3)
@@ -415,11 +411,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.05000019
+      value: -0.04
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.4000001
+      value: -1.33
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -456,6 +452,22 @@ PrefabInstance:
     - target: {fileID: 6315424045553238267, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_SortingOrder
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6752692660587698105, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_Mass
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_IncludeLayers.m_Bits
+      value: 512
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
@@ -495,7 +507,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.04862291, y: -2.2853253}
+  m_ConnectedAnchor: {x: -0.03241527, y: -2.171869}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -517,7 +529,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 5
+  m_Mass: 0.5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -540,18 +552,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2249109345646224820}
     m_Modifications:
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_Mass
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_BodyType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_UseAutoMass
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_UseLimits
       value: 1
@@ -590,11 +590,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.01
+      value: -0.02
       objectReference: {fileID: 0}
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.89
+      value: -2.91
       objectReference: {fileID: 0}
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -636,6 +636,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: closed chain part  (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 8944944561449031340, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_Mass
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_UseAutoMass
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
     m_RemovedGameObjects: []
@@ -669,7 +685,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.06483249, y: -2.4149885}
+  m_ConnectedAnchor: {x: 0.03241722, y: -2.560861}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -691,7 +707,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 5
+  m_Mass: 0.5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -719,18 +735,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2249109345646224820}
     m_Modifications:
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_Mass
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_BodyType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_UseAutoMass
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -8.705875
@@ -799,6 +803,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: closed chain part  (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 8944944561449031340, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_Mass
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_UseAutoMass
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
     m_RemovedGameObjects: []
@@ -852,7 +872,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 5
+  m_Mass: 0.5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -875,18 +895,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2249109345646224820}
     m_Modifications:
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_Mass
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_BodyType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
-      propertyPath: m_IncludeLayers.m_Bits
-      value: 512
-      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part (1)
@@ -905,11 +913,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.03999996
+      value: 0.02
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.26
+      value: -7.14
       objectReference: {fileID: 0}
     - target: {fileID: 3631442160069928713, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -946,6 +954,22 @@ PrefabInstance:
     - target: {fileID: 6315424045553238267, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_SortingOrder
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6752692660587698105, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_Mass
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3146163012028122888, guid: 41a14acb61c7236409d1731cdaa3fb00, type: 3}
+      propertyPath: m_IncludeLayers.m_Bits
+      value: 512
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
@@ -985,7 +1009,7 @@ HingeJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: -0.048624855, y: -2.2853253}
+  m_ConnectedAnchor: {x: 0.016207635, y: -2.1394527}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -1007,7 +1031,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 5
+  m_Mass: 0.5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -1030,29 +1054,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2249109345646224820}
     m_Modifications:
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_Mass
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_BodyType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_UseAutoMass
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_UseLimits
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.048624855
+      value: 0.016209584
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.6419013
+      value: -2.5770686
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -1084,11 +1096,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.01
+      value: 0.03
       objectReference: {fileID: 0}
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -8.89
+      value: -8.73
       objectReference: {fileID: 0}
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1130,6 +1142,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: 'closed chain part '
       objectReference: {fileID: 0}
+    - target: {fileID: 8944944561449031340, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_Mass
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_UseAutoMass
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1155,7 +1183,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 5
+  m_Mass: 0.5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -1183,29 +1211,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2249109345646224820}
     m_Modifications:
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_Mass
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_BodyType
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
-      propertyPath: m_UseAutoMass
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_UseLimits
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.048624855
+      value: 0.03241527
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.5122366
+      value: -2.4960284
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -1237,11 +1253,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.01
+      value: 0.01
       objectReference: {fileID: 0}
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -5.85
+      value: -5.82
       objectReference: {fileID: 0}
     - target: {fileID: 6181611841142873375, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1283,6 +1299,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: closed chain part  (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8944944561449031340, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_Mass
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1344106300554770550, guid: ed208bef35fc3fc4f80dc86f607e1b30, type: 3}
+      propertyPath: m_UseAutoMass
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1308,7 +1340,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 5
+  m_Mass: 0.5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1

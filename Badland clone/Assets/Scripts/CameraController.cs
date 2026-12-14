@@ -7,16 +7,18 @@ using UnityEngine.UIElements;
 
 public class CameraController : MonoBehaviour
 {
-    public float speed = 1f;
+    public float speed = 5f;
     public Vector3 direction = Vector3.right;
     public Transform character;
     public float plusDx = 2f;
+    public float deathEdge = -10f;
     public Vector3 cameraMovePos;
-    public float chapos;
-    public float deathpos;
+    //public float chapos;
+    //public float deathpos;
      public bool stopping = false;
-   Character cha;
+    Character cha;
     GameManager gm;
+
     private void Start() {
 
         cha = FindAnyObjectByType<Character>();
@@ -26,15 +28,16 @@ public class CameraController : MonoBehaviour
 
     private void Update()
     {
-        if (stopping)
+        if (stopping == true)
         {
             speed -= Time.deltaTime * 0.4f;
             speed = Mathf.Max(speed, 0);
         }
+
         cameraMovePos.x += Time.deltaTime * speed;
         var newPos = cameraMovePos;
-
         Vector3? rightmost = gm.GetrightmostCha();
+
         if (rightmost == null)
         {
         }
@@ -46,10 +49,21 @@ public class CameraController : MonoBehaviour
                 newPos.x = r.x - plusDx;
             }
         }
-
         if (newPos.x > transform.position.x)
             transform.position = newPos;
-        
+
+        Vector3? chaPos = gm.CharacterOverEdge();
+
+        if (chaPos == null) { }
+        else {
+            var c = chaPos.Value;
+            if (c.x - newPos.x < deathEdge) {
+                print("character over edge");
+                cha = FindAnyObjectByType<Character>();
+                cha.Death();   
+            }
+        }
+
         //Vector3 pos = rightmost.Value;
         //var edge = pos.x + chapos;
         //var deathEdge = pos.x + deathpos;
@@ -69,17 +83,25 @@ public class CameraController : MonoBehaviour
         //    transform.position += direction * p.x;
         //}
     }
+
+    public void CameraSpeedChanged() {
+
+        print("camera item activated");
+        gm = FindAnyObjectByType<GameManager>();
+        // cameraMovePos.x = cameraMovePos.x * (1 + gm.cameraSpeed * 5f); // ei toimi :(
+
+    }
     public void Stop()
     {
         stopping = true;
     }
 
-    private void OnDrawGizmos() {
+    //private void OnDrawGizmos() {
 
-        //piirrä mis death ja cha pos menee
-        var chaposVector = new Vector3(chapos, 0, 0);
-        var deathposVector = new Vector3(deathpos, 0, 0);
-        Gizmos.DrawLine(chaposVector, deathposVector);
-    }
+    //    //piirrï¿½ mis death ja cha pos menee
+    //    var chaposVector = new Vector3(chapos, 0, 0);
+    //    var deathposVector = new Vector3(deathpos, 0, 0);
+    //    Gizmos.DrawLine(chaposVector, deathposVector);
+    //}
 
 }
