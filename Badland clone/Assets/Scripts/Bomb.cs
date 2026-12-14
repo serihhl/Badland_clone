@@ -6,9 +6,10 @@ public class Bomb : MonoBehaviour
 
     public float force = 10f;
     public float radius = 8f;
+    GameManager gm;
 
     private void Start() {
-        
+        gm = GameManager.instance;
     }
 
     private void OnCollisionEnter2D(Collision2D collision) {
@@ -31,6 +32,8 @@ public class Bomb : MonoBehaviour
                 float falloff = 1 - (distance / radius);
                 if (falloff > 0) {
                     rb.AddForce(direction.normalized * force * falloff, ForceMode2D.Impulse);
+
+                    gm.StunTimer();
                 }
             }
         }

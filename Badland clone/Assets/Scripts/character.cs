@@ -7,6 +7,8 @@ using UnityEngine.InputSystem;
 [SelectionBase]
 public class Character : MonoBehaviour
 {
+    [SerializeField] bool stunned = false;
+    public float stunTimer = 3f;
     public float accelerationFactor = 5f;
     public float newMass = 0.4f;
     public float newGrav = 0.2f;
@@ -104,24 +106,25 @@ public class Character : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
         
-        if (collision.gameObject.CompareTag("Laser"))
-        {
-            animator.Play("lasered character");
-            AudioFW.Play("lazer");
-            Invoke("Death", DeathTimer);
-        }
-        if (collision.gameObject.CompareTag("Damaging")) {
-            animator.Play("exploding character");
-            AudioFW.Play("Stab death");
-            Invoke("Death", DeathTimer);
+        if (stunned != true) {
+            if (collision.gameObject.CompareTag("Laser")) {
+                animator.Play("lasered character");
+                AudioFW.Play("lazer");
+                Invoke("Death", DeathTimer);
+            }
+            if (collision.gameObject.CompareTag("Damaging")) {
+                animator.Play("exploding character");
+                AudioFW.Play("Stab death");
+                Invoke("Death", DeathTimer);
 
-        } else if (collision.gameObject.CompareTag("Spikeball")) {
+            } else if (collision.gameObject.CompareTag("Spikeball")) {
 
-            rb.bodyType = RigidbodyType2D.Kinematic;
-            gameObject.transform.SetParent(collision.gameObject.transform);
-            animator.Play("exploding character");
-            AudioFW.Play("spikeball death");
-            Invoke("Death", DeathTimer);
+                rb.bodyType = RigidbodyType2D.Kinematic;
+                gameObject.transform.SetParent(collision.gameObject.transform);
+                animator.Play("exploding character");
+                AudioFW.Play("spikeball death");
+                Invoke("Death", DeathTimer);
+            }
         }
     }
 
@@ -132,11 +135,20 @@ public class Character : MonoBehaviour
         gm.CharacterDied(this);
     }
 
-    public void Teleported() {
-
-        print("teleported out");
-        var endRb = tp.GetComponent<Rigidbody2D>();
-        var endPos = endRb.position;
-        transform.position = new Vector3(endPos.x + 2, endPos.y, 0);
+    public void Stunned() {
+        stunned = true;
+        Invoke("unStunned", stunTimer);
     }
+
+    public void unStunned() {
+        stunned = false;
+    }
+
+    //public void Teleported() {
+
+    //    print("teleported out");
+    //    var endRb = tp.GetComponent<Rigidbody2D>();
+    //    var endPos = endRb.position;
+    //    transform.position = new Vector3(endPos.x + 2, endPos.y, 0);
+    //}
 }
