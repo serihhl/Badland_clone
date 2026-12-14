@@ -8,6 +8,7 @@ TagManager:
   - Spikeball
   - Falling
   - PickupItem
+  - Laser
   layers:
   - Default
   - TransparentFX
