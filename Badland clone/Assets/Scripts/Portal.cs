@@ -16,7 +16,8 @@ public class Portal : MonoBehaviour
 
         ogGravityScale = playerRB.gravityScale;
         playerRB.gravityScale = 0;
-       
+
+        AudioFW.Play("Portal sound");
     }
     private void FixedUpdate()
     {

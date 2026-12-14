@@ -90,7 +90,7 @@ public class Character : MonoBehaviour
     }
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
-        AudioFW.Play("Object hit");
+        
         if (collision.gameObject.CompareTag("Laser"))
         {
             animator.Play("lasered character");

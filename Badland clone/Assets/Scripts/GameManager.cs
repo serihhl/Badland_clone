@@ -81,7 +81,6 @@ public partial class GameManager : MonoBehaviour
     {
         SceneManager.LoadScene(scene);
         characters.Clear();
-        AudioFW.PlayLoop("BG music");
         yield return null;
 
         if (checkpointToLoad == null)
@@ -129,6 +128,7 @@ public partial class GameManager : MonoBehaviour
         Character existingCha = FindAnyObjectByType<Character>();
 
         var clone = Instantiate(characterPrefab);
+
         characters.Add(clone.GetComponent<Character>());
 
         if (existingCha != null)
@@ -190,15 +190,19 @@ public partial class GameManager : MonoBehaviour
 
         if (pickup == PickUpItemType.BiggerChar) {
             print("Bigger");
+            AudioFW.Play("Potion pickup");
             characterSize++;
         } else if (pickup == PickUpItemType.SmallerChar) {
             print("Smaller");
+            AudioFW.Play("Potion pickup");
             characterSize--;
         } else if (pickup == PickUpItemType.FasterChar) {
             print("Faster");
+            AudioFW.Play("speed item");
             characterSpeed++;
         } else if (pickup == PickUpItemType.SlowerChar) {
             print("Slower");
+            AudioFW.Play("speed item");
             characterSpeed--;
         }            
         foreach(Character cha in characters) {
