@@ -92,10 +92,12 @@ public class Character : MonoBehaviour
         if (collision.gameObject.CompareTag("Laser"))
         {
             animator.Play("lasered character");
+            AudioFW.Play("lazer");
             Invoke("Death", DeathTimer);
         }
         if (collision.gameObject.CompareTag("Damaging")) {
             animator.Play("exploding character");
+            AudioFW.Play("Stab death");
             Invoke("Death", DeathTimer);
 
         } else if (collision.gameObject.CompareTag("Spikeball")) {
@@ -103,6 +105,7 @@ public class Character : MonoBehaviour
             rb.bodyType = RigidbodyType2D.Kinematic;
             gameObject.transform.SetParent(collision.gameObject.transform);
             animator.Play("exploding character");
+            AudioFW.Play("spikeball death");
             Invoke("Death", DeathTimer);
         }
     }

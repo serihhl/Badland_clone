@@ -48,6 +48,10 @@ public partial class GameManager : MonoBehaviour
 
     void Update()
     {
+        if (Keyboard.current.sKey.wasPressedThisFrame)
+        {
+            AudioFW.Play("bomb sound");
+        }
         if (Keyboard.current.lKey.wasPressedThisFrame)
         {
             LoadFromCheckpoint();
@@ -77,6 +81,7 @@ public partial class GameManager : MonoBehaviour
     {
         SceneManager.LoadScene(scene);
         characters.Clear();
+        AudioFW.PlayLoop("BG music");
         yield return null;
 
         if (checkpointToLoad == null)
@@ -95,6 +100,7 @@ public partial class GameManager : MonoBehaviour
         mlp = FindAnyObjectByType<Multiply>();
         camera = FindAnyObjectByType<CameraController>();
         tp = FindAnyObjectByType<Teleport>();
+        
 
         characterSpeed = 0;
         characterSize = 0;
@@ -184,7 +190,6 @@ public partial class GameManager : MonoBehaviour
 
         if (pickup == PickUpItemType.BiggerChar) {
             print("Bigger");
-            AudioFW.Play("potion sound");
             characterSize++;
         } else if (pickup == PickUpItemType.SmallerChar) {
             print("Smaller");
