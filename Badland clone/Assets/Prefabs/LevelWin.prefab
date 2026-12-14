@@ -161,7 +161,7 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -4.3, y: 0}
+  m_Offset: {x: 0.15, y: -1.56}
   m_Radius: 23.5
 --- !u!114 &3903340364085296810
 MonoBehaviour:
@@ -203,7 +203,7 @@ Transform:
   m_GameObject: {fileID: 8516985773165915002}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -1.5, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -257,3 +257,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dde3db64048867e49980e0cd5b3d2d61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelPassed
+  winTimer: 0.5
