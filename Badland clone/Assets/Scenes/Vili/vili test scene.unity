@@ -1173,6 +1173,10 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2426840068473170144, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
+      propertyPath: testingFromPlayableScene
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2426840068473170144, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: 'checkpoints.Array.data[0]'
       value: 
       objectReference: {fileID: 1511193227}
