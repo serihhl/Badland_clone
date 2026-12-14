@@ -94,6 +94,7 @@ GameObject:
   - component: {fileID: 99563504381187805}
   - component: {fileID: 1919909227974802913}
   - component: {fileID: 4773954413320263061}
+  - component: {fileID: 5377524307354578896}
   m_Layer: 6
   m_Name: character blue
   m_TagString: Player
@@ -204,6 +205,28 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 3.59
+--- !u!95 &5377524307354578896
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5725227029453038305}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &7953280392027804671
 GameObject:
   m_ObjectHideFlags: 0

@@ -71,6 +71,15 @@ public partial class GameManager : MonoBehaviour
         }
         var gms = FindObjectsByType<GameManager>();
         howMany = gms.Length;
+
+        for (int i = 0; i < characters.Count; i++)
+        {
+           if (characters[i].transform.position.x < camera.transform.position.x + camera.deathEdge)
+            {
+                characters[i].Death();
+                i--;
+            }
+        }
     }
 
     public void LoadFromCheckpoint()

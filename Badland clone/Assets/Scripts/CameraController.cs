@@ -47,17 +47,18 @@ public class CameraController : MonoBehaviour
         if (newPos.x > transform.position.x)
             transform.position = newPos;
 
-        Vector3? chaPos = gm.CharacterOverEdge();
 
-        if (chaPos == null) { }
-        else {
-            var c = chaPos.Value;
-            if (c.x - newPos.x < deathEdge) {
-                print("character over edge");
-                cha = FindAnyObjectByType<Character>();
-                cha.Death();   
-            }
-        }
+        //Vector3? chaPos = gm.CharacterOverEdge();
+
+        //if (chaPos == null) { }
+        //else {
+        //    var c = chaPos.Value;
+        //    if (c.x - newPos.x < deathEdge) {
+        //        print("character over edge");
+        //        cha = FindAnyObjectByType<Character>();
+        //        cha.Death();   
+        //    }
+        //}
 
         //Vector3 pos = rightmost.Value;
         //var edge = pos.x + chapos;

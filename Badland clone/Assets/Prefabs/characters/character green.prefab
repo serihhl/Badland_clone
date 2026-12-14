@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 287721372695792790}
   - component: {fileID: 5666803474619181454}
   - component: {fileID: 1692671044308461083}
+  - component: {fileID: -4586869380186795502}
   m_Layer: 6
   m_Name: character green
   m_TagString: Player
@@ -122,6 +123,28 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 3.59
+--- !u!95 &-4586869380186795502
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 551316445392668558}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1951567924831083037
 GameObject:
   m_ObjectHideFlags: 0
