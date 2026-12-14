@@ -23,6 +23,7 @@ public class Multiply : MonoBehaviour
 
             for (int i = 0; i < multiplyAmount; i++)
             {
+                AudioFW.Play("10x multiply");
                 gm.MultiplyItem();
             }
             Destroy(gameObject);

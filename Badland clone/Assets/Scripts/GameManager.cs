@@ -80,6 +80,8 @@ public partial class GameManager : MonoBehaviour
     IEnumerator LoadCoroutine()
     {
         SceneManager.LoadScene(scene);
+        AudioFW.Play("BG music");
+        AudioFW.Play("bg ambience");
         characters.Clear();
         yield return null;
 
@@ -163,6 +165,7 @@ public partial class GameManager : MonoBehaviour
             if (!rightmost.HasValue || c.transform.position.x > rightmost.Value.x)
             {
                 rightmost = c.transform.position;
+                print("found rightmost!!");
             }
         }
         return rightmost;
@@ -171,7 +174,11 @@ public partial class GameManager : MonoBehaviour
     public Vector3? CharacterOverEdge() {
         Vector3? chaPos = null;
         foreach (var c in characters) {
-            chaPos = c.transform.position;
+            if (!chaPos.HasValue || c.transform.position.x > chaPos.Value.x)
+            {
+                chaPos = c.transform.position;
+                print("found the one left behind!!");
+            }
         }
         return chaPos;
     }

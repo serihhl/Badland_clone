@@ -82,7 +82,7 @@ public class CameraController : MonoBehaviour
     public void CameraSpeedChanged() {
 
         print("camera item activated");
-        gm = FindAnyObjectByType<GameManager>();
+        //gm = FindAnyObjectByType<GameManager>();
         // cameraMovePos.x = cameraMovePos.x * (1 + gm.cameraSpeed * 5f); // ei toimi :(
 
     }
@@ -91,12 +91,5 @@ public class CameraController : MonoBehaviour
         stopping = true;
     }
 
-    //private void OnDrawGizmos() {
-
-    //    //piirr� mis death ja cha pos menee
-    //    var chaposVector = new Vector3(chapos, 0, 0);
-    //    var deathposVector = new Vector3(deathpos, 0, 0);
-    //    Gizmos.DrawLine(chaposVector, deathposVector);
-    //}
 
 }
