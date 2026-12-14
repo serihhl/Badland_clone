@@ -13,6 +13,7 @@ public class Checkpoint : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             gameManager.CheckpointFound(transform.position);
+            AudioFW.Play("checkpoint sound");
             Debug.Log("player hit checkpoint");
         }
     }
