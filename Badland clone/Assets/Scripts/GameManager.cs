@@ -127,7 +127,8 @@ public partial class GameManager : MonoBehaviour
     }
     public void MultiplyItem()
     {
-        Character existingCha = FindAnyObjectByType<Character>();
+        Character existingCha = FindAnyObjectByType<Character>(); 
+        // TODO : specific character
        
         var clone = Instantiate(characterPrefab);
         characters.Add(clone.GetComponent<Character>());
@@ -135,7 +136,8 @@ public partial class GameManager : MonoBehaviour
         if (existingCha != null)
         {
             clone.transform.localScale = existingCha.transform.localScale;
-            clone.GetComponent<Character>().speed = existingCha.speed;
+            var rb = clone.GetComponent<Rigidbody2D>();
+            rb.linearVelocity = existingCha.GetComponent<Rigidbody2D>().linearVelocity;
         }
         //clone.layer = LayerMask.NameToLayer("player");
         //clone.tag = "Player";
@@ -202,14 +204,17 @@ public partial class GameManager : MonoBehaviour
             characterSize--;
         } else if (pickup == PickUpItemType.FasterChar) {
             print("Faster");
-            AudioFW.Play("speed item");
+            AudioFW.Play("acceleration item");
             characterSpeed++;
         } else if (pickup == PickUpItemType.SlowerChar) {
             print("Slower");
-            AudioFW.Play("speed item");
+            AudioFW.Play("acceleration item");
             characterSpeed--;
-        }            
-        foreach(Character cha in characters) {
+        }
+        characterSpeed = Mathf.Clamp(characterSpeed, -3, 3);
+        characterSize = Mathf.Clamp(characterSize, -3, 3);
+
+        foreach (Character cha in characters) {
                 cha.SizeSpeedValuesChanged();
             }
     }
