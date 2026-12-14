@@ -6,7 +6,7 @@ using UnityEngine;
 
 [ExecuteInEditMode]
 public class ParallaxLayer : MonoBehaviour {
-    [Tooltip("Parallax scroll speed relative to camera movement")]
+    [Tooltip("Parallax scroll acceleration relative to camera movement")]
     public float speedX;
     public float speedY;
 
