@@ -107,9 +107,16 @@ public partial class GameManager : MonoBehaviour
     }
     public void MultiplyItem()
     {
-        
+        Character existingCha = FindAnyObjectByType<Character>();
+
         var clone = Instantiate(characterPrefab);
         characters.Add(clone.GetComponent<Character>());
+
+        if (existingCha != null)
+        {
+            clone.transform.localScale = existingCha.transform.localScale;
+            clone.GetComponent<Character>().speed = existingCha.speed;
+        }
         //clone.layer = LayerMask.NameToLayer("player");
         //clone.tag = "Player";
         clone.transform.position = multiplyPos.position;
