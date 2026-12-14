@@ -3,11 +3,16 @@ using UnityEngine.SceneManagement;
 
 public class LevelPassed : MonoBehaviour
 {
-   
+    public float winTimer = 0f;
+    
+    void LoadWinScene()
+    {
+        SceneManager.LoadScene(4);
+    }
     
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        SceneManager.LoadScene(4);
+        Invoke("LoadWinScene", winTimer);
     }
 }
 
