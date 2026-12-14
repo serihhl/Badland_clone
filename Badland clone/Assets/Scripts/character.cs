@@ -91,7 +91,7 @@ public class Character : MonoBehaviour
 
             rb.bodyType = RigidbodyType2D.Kinematic;
             gameObject.transform.SetParent(collision.gameObject.transform);
-
+            animator.Play("exploding character");
             Invoke("Death", DeathTimer);
         }
     }
