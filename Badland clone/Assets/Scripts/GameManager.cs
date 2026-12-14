@@ -9,13 +9,13 @@ public partial class GameManager : MonoBehaviour
 {
     [AutoStaticsCleanup]
     public static GameManager instance;
+    public float StunTime = 0.2f;
     Character character;
     Checkpoint checkpoint;
     [SerializeField] GameObject characterPrefab;
     [SerializeField] List<Character> characters;
     [Tooltip("Check this if starting GameManager directly from scene")]
     [SerializeField] bool testingFromPlayableScene;
-
     public List<Multiply> multipliers;
     public List<PickUpItemType> charaterItems;
     Transform multiplyPos;
@@ -24,6 +24,7 @@ public partial class GameManager : MonoBehaviour
     CameraController camera;
     Multiply mlp;
     Teleport tp;
+    Character cha;
     public int characterSize { get; private set;  }
     public int characterSpeed { get; private set; }
     public int howMany;
@@ -162,6 +163,7 @@ public partial class GameManager : MonoBehaviour
             testingFromPlayableScene = false;
             scene = SceneManager.GetActiveScene().name;
             LoadFromCheckpoint();
+            cha = GetComponent<Character>();
         }
     }
     public Vector3? GetrightmostCha()
@@ -227,6 +229,13 @@ public partial class GameManager : MonoBehaviour
         foreach (Character cha in characters) {
                 cha.SizeSpeedValuesChanged();
             }
+    }
+
+    public void StunTimer() {
+        foreach (Character cha in characters) {
+            cha.SizeSpeedValuesChanged();
+            cha.Stunned();
+        }
     }
 
     //public void TeleportationIn() {
