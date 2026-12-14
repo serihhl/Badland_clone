@@ -13,6 +13,7 @@ public class Bomb : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision) {
 
+        AudioFW.Play("bomb sound");
         Explosion();
 
     }
