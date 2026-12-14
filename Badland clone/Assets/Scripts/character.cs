@@ -4,7 +4,7 @@ using System.Reflection.Metadata.Ecma335;
 using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.InputSystem;
-
+[SelectionBase]
 public class Character : MonoBehaviour
 {
     public float freeSpinTime = 2f;
@@ -37,9 +37,18 @@ public class Character : MonoBehaviour
         camera = FindAnyObjectByType<CameraController>();
         tp = FindAnyObjectByType<Teleport>();
         bomb = FindAnyObjectByType<Bomb>();
-        animator = GetComponent<Animator>();
+        animator = GetComponentInChildren<Animator>();
 
     }
+    void Update()
+    {
+        if (Keyboard.current.altKey.wasPressedThisFrame)
+        {
+            print("anim");
+            animator.Play("lasered character");
+        }
+    }
+
     public void flyingForward()
     {
         //rb.AddForce(direction.normalized * speed);          <- to fix bomb direction?
@@ -76,7 +85,7 @@ public class Character : MonoBehaviour
         spinTimer = 0;
         if (collision.gameObject.CompareTag("Damaging")) {
             animator.Play("lasered character");
-            Death();
+            Invoke("Death", DeathTimer);
 
         } else if (collision.gameObject.CompareTag("Spikeball")) {
 
