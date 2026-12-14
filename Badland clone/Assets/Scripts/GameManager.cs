@@ -96,9 +96,15 @@ public partial class GameManager : MonoBehaviour
         camera = FindAnyObjectByType<CameraController>();
         tp = FindAnyObjectByType<Teleport>();
 
+        characterSpeed = 0;
+        characterSize = 0;
+
         var cha = Instantiate(characterPrefab);
-        characters.Add(cha.GetComponent<Character>());
+        var chaScript = cha.GetComponent<Character>();
+        characters.Add(chaScript);
+        chaScript.SizeSpeedValuesChanged();   
         cha.transform.position = checkpointToLoad.Value;
+        
     }
 
     public void LoadScene(string newScene)

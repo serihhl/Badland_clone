@@ -29,8 +29,6 @@ public class Character : MonoBehaviour
 
     void Start()
     {
-        originalScale = transform.localScale;
-        originalGravity = Physics2D.gravity;
         rb = GetComponent<Rigidbody2D>();
         gm = GameManager.instance;
         mlp = FindAnyObjectByType<Multiply>();
@@ -40,6 +38,14 @@ public class Character : MonoBehaviour
         animator = GetComponentInChildren<Animator>();
 
     }
+
+    private void Awake() {
+
+        originalScale = transform.localScale;
+        originalGravity = Physics2D.gravity;
+
+    }
+
     void Update()
     {
         if (Keyboard.current.altKey.wasPressedThisFrame)
@@ -52,14 +58,14 @@ public class Character : MonoBehaviour
     public void flyingForward()
     {
         //rb.AddForce(direction.normalized * speed);          <- to fix bomb direction?
-        rb.linearVelocity = direction * speed;
+        rb.linearVelocity = direction.normalized * speed;
     }
 
     public void SizeSpeedValuesChanged() {
 
         transform.localScale = originalScale * (1 + gm.characterSize * 0.1f);
         Physics2D.gravity = originalGravity * (1 + gm.characterSize * 0.15f);
-        direction = direction * (1 + gm.characterSpeed * 0.2f);
+        direction = direction.normalized * (1 + gm.characterSpeed * 0.2f);
 
     }
 
