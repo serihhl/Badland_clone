@@ -247,7 +247,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   accelerationFactor: 0.2
   newMass: 0.2
-  newGrav: 0.2
+  newGrav: 0.1
   freeSpinTime: 1
   acceleration: 50
   maxSpeed: 20
