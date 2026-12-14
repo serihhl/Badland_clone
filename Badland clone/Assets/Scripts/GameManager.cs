@@ -80,6 +80,8 @@ public partial class GameManager : MonoBehaviour
     IEnumerator LoadCoroutine()
     {
         SceneManager.LoadScene(scene);
+        AudioFW.Play("BG music");
+        AudioFW.Play("bg ambiance");
         characters.Clear();
         yield return null;
 
