@@ -132,10 +132,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   accelerationFactor: 0.2
   freeSpinTime: 1
-  acceleration: 40
-  maxSpeed: 12
-  maxSpeedForReal: 20
-  direction: {x: 0.2, y: 0.6}
+  acceleration: 50
+  maxSpeed: 20
+  maxSpeedForReal: 50
+  direction: {x: 0.1, y: 0.6}
   angularVelocity: 1
   angularDampingFactor: 1
   autoSteerFactor: 90
