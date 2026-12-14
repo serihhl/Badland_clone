@@ -173,7 +173,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12c944209b7276b47a14802cdc4d1c01, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PullForce
-  pullForce: 25
+  pullForce: 67
 --- !u!1 &4851483249892468967
 GameObject:
   m_ObjectHideFlags: 0

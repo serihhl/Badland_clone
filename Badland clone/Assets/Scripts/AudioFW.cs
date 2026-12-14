@@ -330,11 +330,11 @@ public class AudioFW : MonoBehaviour
         audioPool.transform.parent = transform;
     }
 
-    void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.A) && showDebugMessages)
-            DebugPrint();
-    }
+    //void Update()
+    //{
+    //    if (Input.GetKeyDown(KeyCode.A) && showDebugMessages)
+    //        DebugPrint();
+    //}
 
     void DebugPrint()
     {

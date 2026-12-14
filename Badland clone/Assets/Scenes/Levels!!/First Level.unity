@@ -703,6 +703,10 @@ PrefabInstance:
       propertyPath: characters.Array.size
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2426840068473170144, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
+      propertyPath: testingFromPlayableScene
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4129791939256624377, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.18137

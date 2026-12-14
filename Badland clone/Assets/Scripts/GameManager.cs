@@ -13,11 +13,14 @@ public partial class GameManager : MonoBehaviour
     Checkpoint checkpoint;
     [SerializeField] GameObject characterPrefab;
     [SerializeField] List<Character> characters;
+    [Tooltip("Check this if starting GameManager directly from scene")]
+    [SerializeField] bool testingFromPlayableScene;
+
     public List<Multiply> multipliers;
     public List<PickUpItemType> charaterItems;
     Transform multiplyPos;
     Vector2? checkpointToLoad;
-    public string scene;
+    string scene;
     CameraController camera;
     Multiply mlp;
     Teleport tp;
@@ -89,6 +92,10 @@ public partial class GameManager : MonoBehaviour
             if (checkpointToLoad == null)
                 Debug.LogError("No starting checkpoint");
         }
+        mlp = FindAnyObjectByType<Multiply>();
+        camera = FindAnyObjectByType<CameraController>();
+        tp = FindAnyObjectByType<Teleport>();
+
         var cha = Instantiate(characterPrefab);
         characters.Add(cha.GetComponent<Character>());
         cha.transform.position = checkpointToLoad.Value;
@@ -107,24 +114,29 @@ public partial class GameManager : MonoBehaviour
     }
     public void MultiplyItem()
     {
-        
+        Character existingCha = FindAnyObjectByType<Character>();
+
         var clone = Instantiate(characterPrefab);
         characters.Add(clone.GetComponent<Character>());
+
+        if (existingCha != null)
+        {
+            clone.transform.localScale = existingCha.transform.localScale;
+            clone.GetComponent<Character>().speed = existingCha.speed;
+        }
         //clone.layer = LayerMask.NameToLayer("player");
         //clone.tag = "Player";
+        multiplyPos = characters[0].transform;
         clone.transform.position = multiplyPos.position;
 
     }
     private void Start()
     {
-        if (scene == "")
+        if (testingFromPlayableScene)
         {
+            testingFromPlayableScene = false;
             scene = SceneManager.GetActiveScene().name;
             LoadFromCheckpoint();
-            mlp = FindAnyObjectByType<Multiply>();
-            camera = FindAnyObjectByType<CameraController>();
-            tp = FindAnyObjectByType<Teleport>();
-
         }
     }
     public Vector3? GetrightmostCha()

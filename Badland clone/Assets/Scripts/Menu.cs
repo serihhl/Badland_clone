@@ -3,11 +3,11 @@ using UnityEngine.SceneManagement;
 
 public class Menu : MonoBehaviour
 {
+    public string firstLevel;
     
-    public void LoadScene()
+    public void LoadFirstLevel()
     {
-        print("xxx");
-        SceneManager.LoadScene(1);
+        GameManager.instance.LoadScene(firstLevel);
     }
    
     public void Quit()
