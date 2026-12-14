@@ -63,7 +63,7 @@ public class Character : MonoBehaviour
 
     public void SizeSpeedValuesChanged() {
 
-        transform.localScale = originalScale * (1 + gm.characterSize * 0.15f);
+        transform.localScale = originalScale * (1 + gm.characterSize * 0.1f);
         rb.mass = originalMass * (1 + gm.characterSize * newMass);
         rb.gravityScale = originalGrav * (1 + gm.characterSize * newGrav);
 
