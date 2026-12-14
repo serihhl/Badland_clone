@@ -186,6 +186,7 @@ GameObject:
   - component: {fileID: 5816232721038176250}
   - component: {fileID: 1295342987138728633}
   - component: {fileID: 8131971946862217495}
+  - component: {fileID: 790165284877826481}
   m_Layer: 6
   m_Name: character purple
   m_TagString: Player
@@ -222,13 +223,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 696d1c6d88d023e41a5e1150957c6046, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  accelerationFactor: 0.2
+  newMass: 0.2
+  newGrav: 0.2
   freeSpinTime: 1
-  speed: 12
-  direction: {x: 0.35, y: 0.6}
+  acceleration: 50
+  maxSpeed: 20
+  maxSpeedForReal: 50
+  direction: {x: 0.1, y: 0.6}
   angularVelocity: 1
   angularDampingFactor: 1
   autoSteerFactor: 90
   DeathTimer: 1.5
+  originalMass: 0
+  originalGrav: 0
   animator: {fileID: 0}
 --- !u!50 &1295342987138728633
 Rigidbody2D:
@@ -293,3 +301,25 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 3.75
+--- !u!95 &790165284877826481
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7703822434027543969}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

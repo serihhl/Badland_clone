@@ -47,17 +47,18 @@ public class CameraController : MonoBehaviour
         if (newPos.x > transform.position.x)
             transform.position = newPos;
 
-        Vector3? chaPos = gm.CharacterOverEdge();
 
-        if (chaPos == null) { }
-        else {
-            var c = chaPos.Value;
-            if (c.x - newPos.x < deathEdge) {
-                print("character over edge");
-                cha = FindAnyObjectByType<Character>();
-                cha.Death();   
-            }
-        }
+        //Vector3? chaPos = gm.CharacterOverEdge();
+
+        //if (chaPos == null) { }
+        //else {
+        //    var c = chaPos.Value;
+        //    if (c.x - newPos.x < deathEdge) {
+        //        print("character over edge");
+        //        cha = FindAnyObjectByType<Character>();
+        //        cha.Death();   
+        //    }
+        //}
 
         //Vector3 pos = rightmost.Value;
         //var edge = pos.x + chapos;
@@ -82,7 +83,7 @@ public class CameraController : MonoBehaviour
     public void CameraSpeedChanged() {
 
         print("camera item activated");
-        gm = FindAnyObjectByType<GameManager>();
+        //gm = FindAnyObjectByType<GameManager>();
         // cameraMovePos.x = cameraMovePos.x * (1 + gm.cameraSpeed * 5f); // ei toimi :(
 
     }
@@ -91,12 +92,5 @@ public class CameraController : MonoBehaviour
         stopping = true;
     }
 
-    //private void OnDrawGizmos() {
-
-    //    //piirr� mis death ja cha pos menee
-    //    var chaposVector = new Vector3(chapos, 0, 0);
-    //    var deathposVector = new Vector3(deathpos, 0, 0);
-    //    Gizmos.DrawLine(chaposVector, deathposVector);
-    //}
 
 }

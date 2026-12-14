@@ -238,6 +238,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3028468723990194981}
     m_Modifications:
+    - target: {fileID: 722258936649354583, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: 0.00928816
@@ -333,6 +337,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3028468723990194981}
     m_Modifications:
+    - target: {fileID: 1624748065282465334, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part (2)
@@ -428,6 +436,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3028468723990194981}
     m_Modifications:
+    - target: {fileID: 722258936649354583, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -2.4700003
@@ -531,6 +543,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6973722699043447575}
     m_Modifications:
+    - target: {fileID: 1624748065282465334, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part (3)
@@ -585,11 +601,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.18147522
+      value: -0.18147492
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.215201
+      value: -2.2152019
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -627,12 +643,12 @@ FixedJoint2D:
   serializedVersion: 4
   m_EnableCollision: 0
   m_ConnectedRigidBody: {fileID: 3246414278482434011}
-  m_BreakForce: Infinity
-  m_BreakTorque: 40
+  m_BreakForce: 220
+  m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
-  m_Anchor: {x: 0, y: -2.9}
-  m_ConnectedAnchor: {x: 0.15597862, y: -2.36615}
+  m_Anchor: {x: 0.12, y: -2.94}
+  m_ConnectedAnchor: {x: 0.04676645, y: -2.3023303}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!4 &1446865275465681445 stripped
@@ -648,6 +664,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6973722699043447575}
     m_Modifications:
+    - target: {fileID: 722258936649354583, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: 0.052541904
@@ -739,13 +759,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3028468723990194981}
     m_Modifications:
+    - target: {fileID: 722258936649354583, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.034517106
+      value: 0.03451747
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.5365233
+      value: -2.5365224
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -834,6 +858,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3028468723990194981}
     m_Modifications:
+    - target: {fileID: 1624748065282465334, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part (1)
@@ -925,6 +953,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6973722699043447575}
     m_Modifications:
+    - target: {fileID: 722258936649354583, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -13.044594
@@ -1012,7 +1044,7 @@ FixedJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.015405655, y: -0.015314579}
+  m_ConnectedAnchor: {x: 0.015406609, y: -0.015314579}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!4 &8913424238903001530 stripped
@@ -1028,6 +1060,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6973722699043447575}
     m_Modifications:
+    - target: {fileID: 1624748065282465334, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part (1)
@@ -1082,11 +1118,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.0971593
+      value: -0.09716277
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.1492217
+      value: -2.1492198
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -1123,6 +1159,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6973722699043447575}
     m_Modifications:
+    - target: {fileID: 722258936649354583, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: 0.002835983
@@ -1214,6 +1254,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6973722699043447575}
     m_Modifications:
+    - target: {fileID: 1624748065282465334, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part (2)
@@ -1268,11 +1312,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.030969761
+      value: -0.030968908
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.2645025
+      value: -2.2645042
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -1309,6 +1353,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6973722699043447575}
     m_Modifications:
+    - target: {fileID: 1624748065282465334, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part
@@ -1404,13 +1452,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6973722699043447575}
     m_Modifications:
+    - target: {fileID: 722258936649354583, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.106549665
+      value: 0.10655152
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.6425974
+      value: -2.6425984
       objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -1495,6 +1547,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3028468723990194981}
     m_Modifications:
+    - target: {fileID: 1624748065282465334, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2327191663807638551, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_Name
       value: open chain part (3)
@@ -1549,11 +1605,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.014051082
+      value: -0.014051325
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.410873
+      value: -2.4108732
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -1590,6 +1646,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3028468723990194981}
     m_Modifications:
+    - target: {fileID: 722258936649354583, guid: 71414d4c302db76459554d852bac267d, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3110201104616067016, guid: 71414d4c302db76459554d852bac267d, type: 3}
       propertyPath: m_ConnectedAnchor.x
       value: -0.08981966
