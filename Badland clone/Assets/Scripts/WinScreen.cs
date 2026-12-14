@@ -3,6 +3,10 @@ using UnityEngine.SceneManagement;
 
 public class WinScreen : MonoBehaviour
 {
+    private void Awake()
+    {
+        AudioFW.Play("Win sound");
+    }
     public void LoadMenuScene()
     {
         print("xxx");
