@@ -172,11 +172,9 @@ public partial class GameManager : MonoBehaviour
     public Vector3? CharacterOverEdge() {
         Vector3? chaPos = null;
         foreach (var c in characters) {
-            if (!chaPos.HasValue || c.transform.position.x > chaPos.Value.x)
-            {
+           
                 chaPos = c.transform.position;
                 print("found the one left behind!!");
-            }
         }
         return chaPos;
     }
