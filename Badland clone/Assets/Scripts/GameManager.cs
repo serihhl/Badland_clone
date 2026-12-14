@@ -126,9 +126,8 @@ public partial class GameManager : MonoBehaviour
     public void MultiplyItem()
     {
         Character existingCha = FindAnyObjectByType<Character>();
-
+       
         var clone = Instantiate(characterPrefab);
-
         characters.Add(clone.GetComponent<Character>());
 
         if (existingCha != null)
