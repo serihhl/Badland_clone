@@ -30,7 +30,6 @@ public class Character : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        gm = GameManager.instance;
         mlp = FindAnyObjectByType<Multiply>();
         camera = FindAnyObjectByType<CameraController>();
         tp = FindAnyObjectByType<Teleport>();
@@ -43,6 +42,7 @@ public class Character : MonoBehaviour
 
         originalScale = transform.localScale;
         originalGravity = Physics2D.gravity;
+        gm = GameManager.instance;
 
     }
 
