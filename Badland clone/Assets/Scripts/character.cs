@@ -74,6 +74,7 @@ public class Character : MonoBehaviour
         if (Keyboard.current.spaceKey.isPressed)
         {
             flyingForward();
+            AudioFW.Play("moving sound");
         }
         if (rb.bodyType == RigidbodyType2D.Kinematic) {
             rb.linearVelocity = Vector2.zero;
@@ -89,6 +90,7 @@ public class Character : MonoBehaviour
     }
     void OnCollisionEnter2D(Collision2D collision) {
         spinTimer = 0;
+        AudioFW.Play("Object hit");
         if (collision.gameObject.CompareTag("Laser"))
         {
             animator.Play("lasered character");
