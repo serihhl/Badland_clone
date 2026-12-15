@@ -953,7 +953,7 @@ SpriteRenderer:
   m_Size: {x: 2.5, y: 3.11}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!4 &850189521
@@ -1634,11 +1634,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4498954390281997084, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: Loop
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4498954390281997084, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: m_PlayOnAwake
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6686409755661219565, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: Loop
