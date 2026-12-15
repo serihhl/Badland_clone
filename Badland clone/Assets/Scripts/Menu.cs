@@ -6,7 +6,7 @@ public class Menu : MonoBehaviour
     public string firstLevel;
     private void Awake()
     {
-        AudioFW.Play("Menu music");
+        //AudioFW.Play("Menu music");
     }
     public void LoadFirstLevel()
     {
@@ -17,9 +17,9 @@ public class Menu : MonoBehaviour
     {
         Application.Quit();
     }
-    public void  SelectCharacter(int characterIndex)
-    {
-        PlayerPrefs.SetInt("SelectedCharacter", characterIndex);
-        PlayerPrefs.Save();
-    }
+    //public void  SelectCharacter(int characterIndex)
+    //{
+    //    PlayerPrefs.SetInt("SelectedCharacter", characterIndex);
+    //    PlayerPrefs.Save();
+    //}
 }
