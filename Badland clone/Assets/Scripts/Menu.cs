@@ -17,9 +17,9 @@ public class Menu : MonoBehaviour
     {
         Application.Quit();
     }
-    //public void  SelectCharacter(int characterIndex)
-    //{
-    //    PlayerPrefs.SetInt("SelectedCharacter", characterIndex);
-    //    PlayerPrefs.Save();
-    //}
+    public void SelectCharacter(int characterIndex)
+    {
+        PlayerPrefs.SetInt("SelectedCharacter", characterIndex);
+        PlayerPrefs.Save();
+    }
 }
