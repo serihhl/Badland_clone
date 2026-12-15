@@ -334,7 +334,7 @@ FixedJoint2D:
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0.030001521, y: 0.029995803}
+  m_ConnectedAnchor: {x: 0.030000571, y: 0.029995808}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!1001 &1525352782998859715
@@ -692,11 +692,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.032812458
+      value: -0.032812092
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.2521996
+      value: -2.2522006
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -787,11 +787,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.13341843
+      value: -0.13341823
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.202191
+      value: -2.2021904
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -1072,11 +1072,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: 0.02628039
+      value: 0.02628048
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.1223722
+      value: -2.1223726
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedRigidBody
@@ -1317,12 +1317,12 @@ FixedJoint2D:
   serializedVersion: 4
   m_EnableCollision: 0
   m_ConnectedRigidBody: {fileID: 9137500197524334732}
-  m_BreakForce: 220
-  m_BreakTorque: 200
+  m_BreakForce: 150
+  m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 1
   m_Anchor: {x: 0.12, y: -2.94}
-  m_ConnectedAnchor: {x: 0.04677452, y: -2.3023305}
+  m_ConnectedAnchor: {x: 0.04677458, y: -2.3023303}
   m_DampingRatio: 0
   m_Frequency: 0
 --- !u!1001 &7705690435386017379
@@ -1490,11 +1490,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.x
-      value: -0.045957692
+      value: -0.045957875
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -2.2471626
+      value: -2.247162
       objectReference: {fileID: 0}
     - target: {fileID: 8912280503533153552, guid: b06a006245940cb4a8890d4c3c655da7, type: 3}
       propertyPath: m_ConnectedRigidBody
