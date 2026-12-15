@@ -146,9 +146,9 @@ public partial class GameManager : MonoBehaviour
         var existingCha = FindAnyObjectByType<Character>();
         // TODO : specific character
 
-        
-        
-            var clone = Instantiate(characterPrefab);
+
+        int selectedIndex = PlayerPrefs.GetInt("SelectedCharacter", 0);
+        var clone = Instantiate(characterPrefabs[selectedIndex]);
             characters.Add(clone.GetComponent<Character>());
 
             if (existingCha != null)
