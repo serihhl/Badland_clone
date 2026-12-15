@@ -757,7 +757,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7582374929301121037, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: Loop
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7582374929301121037, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
+      propertyPath: m_PlayOnAwake
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7582374929301121037, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
+      propertyPath: BypassReverbZones
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7688650067870545501, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: m_Name
@@ -766,6 +774,10 @@ PrefabInstance:
     - target: {fileID: 9190518322652001784, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: m_Volume
       value: 0.892
+      objectReference: {fileID: 0}
+    - target: {fileID: 9190518322652001784, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
