@@ -51,10 +51,11 @@ public partial class GameManager : MonoBehaviour
 
     void Update()
     {
-        //if (Keyboard.current.sKey.wasPressedThisFrame)
-        //{
-        //    AudioFW.Play("bomb sound");
-        //}
+        if (Keyboard.current.sKey.wasPressedThisFrame)
+        {
+            AudioFW.PlayLoop("bomb sound");
+            print("boom");
+        }
         if (Keyboard.current.lKey.wasPressedThisFrame)
         {
             LoadFromCheckpoint();
