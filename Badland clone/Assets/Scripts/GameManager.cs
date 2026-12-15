@@ -227,7 +227,8 @@ public partial class GameManager : MonoBehaviour
         characterSize = Mathf.Clamp(characterSize, -3, 3);
 
         foreach (Character cha in characters) {
-                cha.SizeSpeedValuesChanged();
+            cha.SizeSpeedValuesChanged();
+            //camera.CameraSpeedChanged();
             }
     }
 

@@ -1,20 +1,18 @@
+using System;
 using UnityEngine;
 
 public class FallingSpikeActivationPoint : MonoBehaviour
 {
 
-    Fallingspike spike;
+    [SerializeField] GameObject spike;
 
     private void Start() {
-
-        spike = FindAnyObjectByType<Fallingspike>();
-
     }
 
     void OnTriggerEnter2D(Collider2D collision) {
 
         if (collision.CompareTag("Player")) {
-            spike.SpikeActivated();
+            //spike.SpikeActivated();
         }
     }
 }

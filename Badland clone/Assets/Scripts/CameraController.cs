@@ -7,12 +7,15 @@ public class CameraController : MonoBehaviour
     public Transform character;
     public float plusDx = 2f;
     public float deathEdge = -10f;
+    public float acceleration = 5f;
+    public float accelerationFactor = 5f;
     public Vector3 cameraMovePos;
     //public float chapos;
     //public float deathpos;
      public bool stopping = false;
     Character cha;
     GameManager gm;
+    Rigidbody2D rb;
 
     private void Start() {
 
@@ -33,6 +36,7 @@ public class CameraController : MonoBehaviour
         var newPos = cameraMovePos;
         Vector3? rightmost = gm.GetrightmostCha();
 
+
         if (rightmost == null)
         {
         }
@@ -46,51 +50,17 @@ public class CameraController : MonoBehaviour
         }
         if (newPos.x > transform.position.x)
             transform.position = newPos;
-
-
-        //Vector3? chaPos = gm.CharacterOverEdge();
-
-        //if (chaPos == null) { }
-        //else {
-        //    var c = chaPos.Value;
-        //    if (c.x - newPos.x < deathEdge) {
-        //        print("character over edge");
-        //        cha = FindAnyObjectByType<Character>();
-        //        cha.Death();   
-        //    }
-        //}
-
-        //Vector3 pos = rightmost.Value;
-        //var edge = pos.x + chapos;
-        //var deathEdge = pos.x + deathpos;
-        //if (pos.x < edge)
-        //{
-        //    transform.position = new Vector3(edge, 0, transform.position.z);
-        //}
-        //else if (pos.x < deathEdge)
-        //{
-        //    print("camera killed character");
-        //    cha.Death();
-        //}
-        //else
-        //{
-        //    var p = transform.position;
-        //    p.x = speed * Time.deltaTime;
-        //    transform.position += direction * p.x;
-        //}
     }
 
-    public void CameraSpeedChanged() {
+    //public void CameraSpeedChanged() {
+    //    print("camera item activated");
+    //    var newVelocity = rb.linearVelocity;
+    //    var finalAcceleration = acceleration * (1 + gm.characterSpeed * accelerationFactor);
+    //    newVelocity += finalAcceleration * Time.deltaTime * direction.normalized;
+    //}
 
-        print("camera item activated");
-        //gm = FindAnyObjectByType<GameManager>();
-        // cameraMovePos.x = cameraMovePos.x * (1 + gm.cameraSpeed * 5f); // ei toimi :(
-
-    }
     public void Stop()
     {
         stopping = true;
     }
-
-
 }
