@@ -49,6 +49,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 696d1c6d88d023e41a5e1150957c6046, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  stunned: 0
+  stunTimer: 3
   accelerationFactor: 0.2
   newMass: 0.2
   newGrav: 0.1
@@ -160,7 +162,7 @@ GameObject:
   - component: {fileID: 1750407131432692168}
   - component: {fileID: 2313169670989998883}
   - component: {fileID: 3280757534353981065}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: pullforce
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -195,10 +197,10 @@ CircleCollider2D:
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 1662
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 1662
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -208,10 +210,10 @@ CircleCollider2D:
     m_Bits: 4294967295
   m_ContactCaptureLayers:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 1
   m_CallbackLayers:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 1
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
