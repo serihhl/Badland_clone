@@ -747,6 +747,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6686409755661219565, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7099865986199710788, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7688650067870545501, guid: 3161827a20ea4af409ea8abfe4471d13, type: 3}
       propertyPath: m_Name
       value: Managers
