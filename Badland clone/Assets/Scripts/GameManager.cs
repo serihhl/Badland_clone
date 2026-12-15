@@ -51,11 +51,11 @@ public partial class GameManager : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current.sKey.wasPressedThisFrame)
-        {
-            AudioFW.PlayLoop("bomb sound");
-            print("boom");
-        }
+        //if (Keyboard.current.sKey.wasPressedThisFrame)
+        //{
+        //    AudioFW.Play("10x multiply");
+        //    print("boom");
+        //}
         if (Keyboard.current.lKey.wasPressedThisFrame)
         {
             LoadFromCheckpoint();
@@ -80,7 +80,7 @@ public partial class GameManager : MonoBehaviour
         {
            if (characters[i].transform.position.x < camera.transform.position.x + camera.deathEdge)
             {
-                AudioFW.PlayLoop("outside screen");
+                AudioFW.Play("outside screen");
                 characters[i].Death();
                 i--;
             }
