@@ -80,7 +80,7 @@ public partial class GameManager : MonoBehaviour
         {
            if (characters[i].transform.position.x < camera.transform.position.x + camera.deathEdge)
             {
-                AudioFW.Play("outside screen");
+                AudioFW.PlayLoop("outside screen");
                 characters[i].Death();
                 i--;
             }
