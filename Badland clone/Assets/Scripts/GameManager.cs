@@ -28,6 +28,8 @@ public partial class GameManager : MonoBehaviour
     public int characterSize { get; private set;  }
     public int characterSpeed { get; private set; }
     public int howMany;
+    public GameObject[] characterPrefabs;
+
 
     private void Awake()
     {
@@ -117,11 +119,14 @@ public partial class GameManager : MonoBehaviour
         characterSpeed = 0;
         characterSize = 0;
 
-        var cha = Instantiate(characterPrefab);
-        var chaScript = cha.GetComponent<Character>();
-        characters.Add(chaScript);
-        chaScript.SizeSpeedValuesChanged();   
-        cha.transform.position = checkpointToLoad.Value;
+        int selectedIndex = PlayerPrefs.GetInt("SelectedCharacter", 0);
+        
+            var cha = Instantiate(characterPrefabs[selectedIndex]);
+            var chaScript = cha.GetComponent<Character>();
+            characters.Add(chaScript);
+            chaScript.SizeSpeedValuesChanged();
+            cha.transform.position = checkpointToLoad.Value;
+        
         
     }
 
@@ -140,22 +145,25 @@ public partial class GameManager : MonoBehaviour
     {
         var existingCha = FindAnyObjectByType<Character>();
         // TODO : specific character
-       
-        var clone = Instantiate(characterPrefab);
-        characters.Add(clone.GetComponent<Character>());
 
-        if (existingCha != null)
-        {
-            clone.transform.localScale = existingCha.transform.localScale;
-            var rb = clone.GetComponent<Rigidbody2D>();
-            rb.linearVelocity = existingCha.GetComponent<Rigidbody2D>().linearVelocity;
+        
+        
+            var clone = Instantiate(characterPrefab);
+            characters.Add(clone.GetComponent<Character>());
+
+            if (existingCha != null)
+            {
+                clone.transform.localScale = existingCha.transform.localScale;
+                var rb = clone.GetComponent<Rigidbody2D>();
+                rb.linearVelocity = existingCha.GetComponent<Rigidbody2D>().linearVelocity;
+            }
+            //clone.layer = LayerMask.NameToLayer("player");
+            //clone.tag = "Player";
+
+            clone.transform.position = multiplyPos.position;
         }
-        //clone.layer = LayerMask.NameToLayer("player");
-        //clone.tag = "Player";
-       
-        clone.transform.position = multiplyPos.position;
 
-    }
+    
     private void Start()
     {
         if (testingFromPlayableScene)
@@ -166,6 +174,9 @@ public partial class GameManager : MonoBehaviour
             cha = GetComponent<Character>();
         }
     }
+    
+    
+  
     public Vector3? GetrightmostCha()
     {
         Vector3? rightmost = null;
