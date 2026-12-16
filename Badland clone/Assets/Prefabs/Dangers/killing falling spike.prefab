@@ -91,6 +91,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 35e7926003777f741bb0b76f3f5f9623, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fallingpoint
+  spike: {fileID: 7647106456804141105}
 --- !u!1 &2095103367138512412
 GameObject:
   m_ObjectHideFlags: 0
@@ -117,7 +118,7 @@ Transform:
   m_GameObject: {fileID: 2095103367138512412}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -8.51, z: 0}
+  m_LocalPosition: {x: 0, y: -9.97, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -195,7 +196,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -5.005, y: -2.73379, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.84679, y: 0.84679, z: 0.84679}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7943582387938219339}
@@ -1337,7 +1338,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1941739453003788016, guid: 8789466cf9bb04d49b7bac5fcfbd9cda, type: 3}
       propertyPath: m_Name
-      value: Rock1
+      value: Spike
       objectReference: {fileID: 0}
     - target: {fileID: 1941739453003788016, guid: 8789466cf9bb04d49b7bac5fcfbd9cda, type: 3}
       propertyPath: m_TagString

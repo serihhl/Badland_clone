@@ -12,7 +12,8 @@ public class FallingSpikeActivationPoint : MonoBehaviour
     void OnTriggerEnter2D(Collider2D collision) {
 
         if (collision.CompareTag("Player")) {
-            //spike.SpikeActivated();
+            spike.GetComponent<Fallingspike>().SpikeActivated();
+            print("spike activated");
         }
     }
 }
