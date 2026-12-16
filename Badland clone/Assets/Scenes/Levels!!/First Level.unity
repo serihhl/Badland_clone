@@ -3336,6 +3336,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1531890141}
     m_Modifications:
+    - target: {fileID: 866454014286241884, guid: c4b2298492a51ab42b965206f2d90dad, type: 3}
+      propertyPath: door
+      value: 
+      objectReference: {fileID: 1266339501}
     - target: {fileID: 2010711607439810205, guid: c4b2298492a51ab42b965206f2d90dad, type: 3}
       propertyPath: m_Name
       value: Button
@@ -5083,6 +5087,11 @@ PrefabInstance:
 --- !u!4 &1266339500 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6093247224747989741, guid: 2dd427b7140031442a1fd0cb8cf59777, type: 3}
+  m_PrefabInstance: {fileID: 1266339499}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1266339501 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 562177875803712964, guid: 2dd427b7140031442a1fd0cb8cf59777, type: 3}
   m_PrefabInstance: {fileID: 1266339499}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1298979379
