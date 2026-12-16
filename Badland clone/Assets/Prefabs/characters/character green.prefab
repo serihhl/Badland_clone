@@ -51,7 +51,7 @@ MonoBehaviour:
   stunned: 0
   stunTimer: 3
   accelerationFactor: 0.2
-  newMass: 0.2
+  newMass: 0.25
   newGrav: 0.1
   freeSpinTime: 1
   acceleration: 50

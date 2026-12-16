@@ -43,7 +43,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 226677864773915019, guid: d63662f4f7e696346a710bd22ded77f4, type: 3}
       propertyPath: m_ExcludeLayers.m_Bits
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 226677864773915019, guid: d63662f4f7e696346a710bd22ded77f4, type: 3}
       propertyPath: m_IncludeLayers.m_Bits
@@ -131,6 +131,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 4342130731419094115}
     m_Modifications:
+    - target: {fileID: 627053660081754152, guid: e94a5560b1ec9fe4a814c4ee12d1378f, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2721310275613605203, guid: e94a5560b1ec9fe4a814c4ee12d1378f, type: 3}
       propertyPath: m_Layer
       value: 9
