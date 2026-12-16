@@ -248,7 +248,7 @@ MonoBehaviour:
   stunned: 0
   stunTimer: 3
   accelerationFactor: 0.2
-  newMass: 0.2
+  newMass: 0.25
   newGrav: 0.1
   freeSpinTime: 1
   acceleration: 50
@@ -287,7 +287,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
 --- !u!58 &8131971946862217495
 CircleCollider2D:

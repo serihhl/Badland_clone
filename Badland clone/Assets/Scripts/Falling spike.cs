@@ -16,16 +16,16 @@ public class Fallingspike : MonoBehaviour
 
     }
 
-    private void OnCollisionEnter2D(Collision2D collision) {
-        if (collision.gameObject.CompareTag("Falling")) {
-
-            rb.bodyType = RigidbodyType2D.Kinematic;
-            gameObject.transform.SetParent(collision.gameObject.transform);
-        }
-    }
-
     public void SpikeActivated() {
         rb.bodyType = RigidbodyType2D.Dynamic;
     }
 
+    private void OnCollisionEnter2D(Collision2D collision) {
+        if (collision.gameObject.CompareTag("Falling")) {
+
+            print("spike hit ground");
+            rb.bodyType = RigidbodyType2D.Kinematic;
+            gameObject.transform.SetParent(collision.gameObject.transform);
+        }
+    }
 }

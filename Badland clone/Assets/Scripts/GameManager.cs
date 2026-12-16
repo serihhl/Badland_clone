@@ -134,7 +134,7 @@ public partial class GameManager : MonoBehaviour
     public void LoadScene(string newScene)
     {
         scene = newScene;
-        //checkpointToLoad = null;
+        checkpointToLoad = null;
         LoadFromCheckpoint();
     }
 

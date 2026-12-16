@@ -3,7 +3,7 @@ using UnityEngine;
 public class Button : MonoBehaviour
 {
     Rigidbody2D rb;
-    Door door;
+    [SerializeField] GameObject door;
     GameManager gm;
     
     public Vector2 direction = Vector2.down;
@@ -11,7 +11,6 @@ public class Button : MonoBehaviour
     private void Start() {
 
         rb = GetComponent<Rigidbody2D>();
-        door = FindAnyObjectByType<Door>();
         gm = GameManager.instance;
 
     }
@@ -20,8 +19,8 @@ public class Button : MonoBehaviour
 
         print("button pressed");
         AudioFW.Play("Button");
+        door.GetComponent<Door>().Open();
         rb.transform.localPosition = direction;
-        door.Open();
 
     }
 }
